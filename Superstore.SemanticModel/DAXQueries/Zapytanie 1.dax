@@ -1,0 +1,9 @@
+EVALUATE
+TOPN(20,
+	SUMMARIZECOLUMNS(
+		DimCustomer[CustomerName],
+		DimSegment[Segment],
+		"Sales", [Sales Amount]
+	)
+)
+ORDER BY [Sales] DESC

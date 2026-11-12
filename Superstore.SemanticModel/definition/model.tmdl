@@ -57,7 +57,7 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_QueryOrder = ["Sample - Superstore","DimShipMode","DimCustomer","DimSegment","DimLocation","DimRegion","DimProduct","FactSales","DimDate"]
 
-annotation PBI_ProTooling = ["DevMode","TMDLView_Desktop"]
+annotation PBI_ProTooling = ["DevMode","TMDLView_Desktop","DaxQueryView_Desktop"]
 
 ref table DimShipMode
 ref table DimCustomer
