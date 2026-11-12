@@ -2,29 +2,9 @@ createOrReplace
 
 	ref table MeasureFolder
 
-		measure 'Sales Amount' = SUM(FactSales[Sales])
+		measure 'Average Order Value' = DIVIDE([Sales Amount],[Total Transactions])
 			formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
-			lineageTag: 4c110ea5-5050-413a-be29-82c56573f7d5
+			lineageTag: 73c022c7-a42d-477e-9c42-4a922ff92a33
 
 			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
-
-		measure 'Total Discount' = Sum(FactSales[Discount])
-			formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
-			lineageTag: 8cc07598-3f1a-4c03-b351-29ff1ad0d31d
-
-			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
-
-		measure 'Total Profit' = SUM(FactSales[Profit])
-			formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
-			lineageTag: 84cd10f8-01f4-4930-aae0-db911c157791
-
-			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
-
-		measure 'Total Quantity' = SUM(FactSales[Quantity])
-			formatString: 0
-			lineageTag: 41ed74d4-bad4-44cb-a672-a6083255dcd8
-
-		measure 'Total Transactions' = COUNTROWS(FactSales)
-			formatString: 0
-			lineageTag: 6121106d-2c89-41df-b172-b87eb58d1bb1
 

@@ -27,6 +27,12 @@ table MeasureFolder
 
 		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
 
+	measure 'Average Order Value' = DIVIDE([Sales Amount],[Total Transactions])
+		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
+		lineageTag: 73c022c7-a42d-477e-9c42-4a922ff92a33
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
 	column Column
 		isHidden
 		formatString: 0
