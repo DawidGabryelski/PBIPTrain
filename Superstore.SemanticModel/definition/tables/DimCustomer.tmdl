@@ -3,10 +3,13 @@ table DimCustomer
 
 	column CustomerID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: e1ac6c50-067b-4b7f-97b3-81894eabac8d
 		summarizeBy: none
 		sourceColumn: CustomerID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 

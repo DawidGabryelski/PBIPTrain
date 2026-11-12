@@ -3,10 +3,13 @@ table DimSegment
 
 	column SegmentID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: d5b9ae2a-40c3-48c1-bbc4-b540ba97780a
 		summarizeBy: none
 		sourceColumn: SegmentID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 

@@ -27,10 +27,10 @@ table FactSales
 		dataType: decimal
 		formatString: #,0.##\ "zł";-#,0.##\ "zł";#,0.##\ "zł"
 		lineageTag: f3cffcd3-6a09-4417-9cce-0d8336ea9bf1
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Sales
 
-		annotation SummarizationSetBy = Automatic
+		annotation SummarizationSetBy = User
 
 		annotation PBI_FormatHint = {"currencyCulture":"pl-PL"}
 
@@ -38,19 +38,21 @@ table FactSales
 		dataType: int64
 		formatString: 0
 		lineageTag: 86bca28f-8222-46b4-9e83-84be2ec003e8
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Quantity
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = User
 
 	column Discount
 		dataType: decimal
 		formatString: #,0.##\ "zł";-#,0.##\ "zł";#,0.##\ "zł"
 		lineageTag: fd41227a-b099-45ff-9d02-d062457f73ef
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Discount
 
-		annotation SummarizationSetBy = Automatic
+		annotation SummarizationSetBy = User
 
 		annotation PBI_FormatHint = {"currencyCulture":"pl-PL"}
 
@@ -58,64 +60,82 @@ table FactSales
 		dataType: decimal
 		formatString: #,0.##\ "zł";-#,0.##\ "zł";#,0.##\ "zł"
 		lineageTag: 13568240-b0fd-424e-8569-5410b535ceed
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Profit
 
-		annotation SummarizationSetBy = Automatic
+		annotation SummarizationSetBy = User
 
 		annotation PBI_FormatHint = {"currencyCulture":"pl-PL"}
 
 	column CustomerID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 69cf5fb9-ca48-4518-ac6d-a7234242f9fd
 		summarizeBy: none
 		sourceColumn: CustomerID
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column LocationID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 16692068-de30-472f-b189-564288a2cf85
 		summarizeBy: none
 		sourceColumn: LocationID
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column ProductID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: c9aba695-32ed-41e9-bf01-eab19e0054de
 		summarizeBy: none
 		sourceColumn: ProductID
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column RegionID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: bd43b36e-b3ec-430b-9144-89bb05473a0e
 		summarizeBy: none
 		sourceColumn: RegionID
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column SegmentID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 4f76abb1-4e1a-429d-b804-dedefda3c092
 		summarizeBy: none
 		sourceColumn: SegmentID
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column ShipModeID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 16b58c20-1d1d-4001-9ec9-98ca0fd6bb7d
 		summarizeBy: none
 		sourceColumn: ShipModeID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
