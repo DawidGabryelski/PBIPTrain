@@ -1,0 +1,51 @@
+table 'Sales Values'
+	lineageTag: e35273f3-bba4-4da1-95db-139fddd2e666
+
+	column 'Sales Values'
+		lineageTag: e6808c0b-2925-4c41-97bf-0f7aae9905da
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Kolejność Sales Values'
+
+		relatedColumnDetails
+			groupByColumn: 'Pola: Sales Values'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pola: Sales Values'
+		isHidden
+		lineageTag: 6969e3b0-1618-4702-bdc1-bed8a0f34db9
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Kolejność Sales Values'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kolejność Sales Values'
+		isHidden
+		formatString: 0
+		lineageTag: 72416141-e2f6-4445-a080-b814e3c19434
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Sales Values' = calculated
+		mode: import
+		source =
+				{
+				    ("Total Profit", NAMEOF('MeasureFolder'[Total Profit]), 0),
+				    ("Total Discount", NAMEOF('MeasureFolder'[Total Discount]), 1),
+				    ("Total Transactions", NAMEOF('MeasureFolder'[Total Transactions]), 2),
+				    ("Sales Amount", NAMEOF('MeasureFolder'[Sales Amount]), 3),
+				    ("Average Order Value", NAMEOF('MeasureFolder'[Average Order Value]), 4)
+				}
+
+	annotation PBI_Id = be4afa06bb8643dd9c84bf2d3a1d06a7
+

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "b7f508805bcc086516ac",
   "position": {
-    "x": 187.5589996477633,
-    "y": 36.069038393800632,
+    "x": 122.63473053892216,
+    "y": 33.183515322296586,
     "z": 2000,
     "height": 40.397323001056712,
-    "width": 478.99682986967241,
+    "width": 543.92109897851356,
     "tabOrder": 2000
   },
   "visual": {
@@ -68,7 +68,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''MeasureFolder''[Sales Amount]'"
+                                "Value": "'''MeasureFolder''[Total Transactions]'"
                               }
                             }
                           ]
@@ -96,7 +96,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''MeasureFolder''[Sales Amount]'"
+                                      "Value": "'''MeasureFolder''[Total Transactions]'"
                                     }
                                   }
                                 ]
@@ -120,7 +120,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "Sales Amount"
+                            "0": "Total Transactions"
                           }
                         ]
                       }
@@ -199,6 +199,20 @@
                   "Value": "false"
                 }
               }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
             }
           }
         }
@@ -230,6 +244,26 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "shadowSpread": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }

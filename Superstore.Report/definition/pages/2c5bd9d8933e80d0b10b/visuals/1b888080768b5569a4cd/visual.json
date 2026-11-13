@@ -5,7 +5,7 @@
     "x": 705.51039098274043,
     "y": 86.565692145121517,
     "z": 1000,
-    "height": 284.224022543149,
+    "height": 314.52201479394154,
     "width": 526.60796054948923,
     "tabOrder": 1000
   },
@@ -32,6 +32,24 @@
             }
           ]
         },
+        "Series": {
+          "projections": [],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales Values"
+                    }
+                  },
+                  "Property": "Sales Values"
+                }
+              },
+              "index": 0
+            }
+          ]
+        },
         "Y": {
           "projections": [
             {
@@ -42,11 +60,28 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Sales Amount"
+                  "Property": "Total Profit"
                 }
               },
-              "queryRef": "MeasureFolder.Sales Amount",
-              "nativeQueryRef": "Sales Amount"
+              "queryRef": "MeasureFolder.Total Profit",
+              "nativeQueryRef": "Total Profit",
+              "displayName": "Total Profit"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales Values"
+                    }
+                  },
+                  "Property": "Sales Values"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -61,7 +96,7 @@
                     "Entity": "MeasureFolder"
                   }
                 },
-                "Property": "Sales Amount"
+                "Property": "Total Profit"
               }
             },
             "direction": "Descending"
@@ -286,6 +321,33 @@
                   }
                 }
               }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "1L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
             }
           }
         }
@@ -298,7 +360,68 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Consumers are our main customer type but home office has biggest average order value'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cosumer segment compared among diffrent measures'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "shadowSpread": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }

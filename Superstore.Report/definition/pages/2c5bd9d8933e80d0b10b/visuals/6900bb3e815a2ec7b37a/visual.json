@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6900bb3e815a2ec7b37a",
   "position": {
-    "x": 187.5589996477633,
+    "x": 122.63473053892216,
     "y": 86.565692145121517,
     "z": 0,
-    "height": 618.94469883761883,
-    "width": 478.99682986967241,
+    "height": 314.52201479394154,
+    "width": 543.92109897851356,
     "tabOrder": 0
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "DimCustomer.CustomerName",
-              "nativeQueryRef": "CustomerName"
+              "nativeQueryRef": "Customer Name",
+              "displayName": "Customer Name"
             },
             {
               "field": {
@@ -41,7 +42,8 @@
                 }
               },
               "queryRef": "DimSegment.Segment",
-              "nativeQueryRef": "Segment"
+              "nativeQueryRef": "Customer Type",
+              "displayName": "Customer Type"
             },
             {
               "field": {
@@ -51,12 +53,12 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Sales Amount"
+                  "Property": "Total Transactions"
                 }
               },
-              "queryRef": "MeasureFolder.Sales Amount",
-              "nativeQueryRef": "Sales Amount",
-              "displayName": "Sales Amount"
+              "queryRef": "MeasureFolder.Total Transactions",
+              "nativeQueryRef": "Total Transactions",
+              "displayName": "Total Transactions"
             }
           ],
           "fieldParameters": [
@@ -88,7 +90,7 @@
                     "Entity": "MeasureFolder"
                   }
                 },
-                "Property": "Sales Amount"
+                "Property": "Total Transactions"
               }
             },
             "direction": "Descending"
@@ -103,7 +105,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "155.31300703776017D"
+                  "Value": "166.83058754390987D"
                 }
               }
             }
@@ -117,7 +119,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "130.22500301429525D"
+                  "Value": "146.12758114445003D"
                 }
               }
             }
@@ -131,7 +133,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "107.72350501686282D"
+                  "Value": "185D"
                 }
               }
             }
@@ -139,11 +141,61 @@
           "selector": {
             "metadata": "MeasureFolder.Sales Amount"
           }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "185D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MeasureFolder.Total Transactions"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "184.5195241361638D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MeasureFolder.Average Order Value"
+          }
         }
       ],
       "columnHeaders": [
         {
-          "properties": {}
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
         }
       ],
       "columnFormatting": [
@@ -314,6 +366,80 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "gridHorizontal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridHorizontalWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "gridHorizontalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 4,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "shadowSpread": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }

@@ -71,6 +71,7 @@ ref table TimeInteligence
 ref table Date
 ref table MeasureFolder
 ref table 'Customer Sales'
+ref table 'Sales Values'
 
 ref cultureInfo pl-PL
 
