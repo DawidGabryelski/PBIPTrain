@@ -4,7 +4,7 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 1383.199951171875,
+        "x": 1383.4667054308966,
         "y": 0
       },
       "nodes": [
@@ -157,6 +157,19 @@
           },
           "nodeIndex": "Customer Sales",
           "nodeLineageTag": "55b02406-6f13-4f00-80cf-5ea3c114bf01",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2302.4667054308966,
+            "y": 313.61284113424676
+          },
+          "nodeIndex": "Sales Values",
+          "nodeLineageTag": "e35273f3-bba4-4da1-95db-139fddd2e666",
           "size": {
             "height": 152,
             "width": 234

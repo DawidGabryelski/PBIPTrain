@@ -33,6 +33,91 @@ table MeasureFolder
 
 		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
 
+	measure '% Of Year' = ```
+			
+			VAR Sales = [Sales Amount]
+			VAR YearSales = CALCULATE(
+			                    [Sales Amount],
+			                    REMOVEFILTERS('Date'[Month],'Date'[Month Number])
+			                )
+			RETURN
+			DIVIDE(Sales,YearSales)
+			
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: 0445b5d0-9208-45a0-af0d-bf6cb3aad1a8
+
+	measure MoM = ```
+			
+			VAR Sales = [Sales Amount]
+			VAR PreviousSales = 
+			    CALCULATE(
+			        [Sales Amount],
+			        DATEADD('Date'[Date], -1, MONTH)
+			    )
+			VAR Result = 
+			    IF(
+			        NOT ISBLANK(Sales) && NOT ISBLANK(PreviousSales),
+			        DIVIDE(Sales - PreviousSales, PreviousSales)
+			    )
+			RETURN
+			    Result
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: 3df9ab0c-861c-43ac-9fd7-3018fbbaca20
+
+	measure 'MoM Colors' =
+			
+			VAR Sales = [Sales Amount]
+			VAR PreviousSales = CALCULATE(
+			    [Sales Amount],
+			   DATEADD('Date'[Date],-1,MONTH)
+			)
+			VAR Result = IF(Sales > PreviousSales, "#4ADD82", "#FA699E")
+			RETURN Result
+		lineageTag: 407b5848-4c21-4bf4-b934-e0f151849d1b
+
+	measure 'MoM Fill Colors' =
+			
+			VAR Sales = [Sales Amount]
+			VAR PreviousSales = CALCULATE(
+			    [Sales Amount],
+			   DATEADD('Date'[Date],-1,MONTH)
+			)
+			VAR Result = IF(Sales > PreviousSales, "#ECF4E8", "#FFE7F0")
+			RETURN Result
+		lineageTag: 6f3a6921-3353-4eff-92dd-437441bbce99
+
+	measure 'MoM Otoczka' = ```
+			
+			VAR Wartosc = [MoM]
+			VAR Tekst = 
+			    SUBSTITUTE(
+			        SUBSTITUTE(
+			            FORMAT(Wartosc, "+0.0%;-0.0%;0.0%"),
+			            "%", "%25"
+			        ),
+			        "+", "%2B"
+			    )
+			VAR KolorTla = IF(Wartosc >= 0, "%23E6F4EA", "%23FCE8E6")
+			VAR KolorTekstu = IF(Wartosc >= 0, "%23137333", "%23C5221F")
+			
+			RETURN
+			IF(
+			    ISBLANK(Wartosc),
+			    BLANK(),
+			    "data:image/svg+xml;utf8," &
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='90' height='28'>" &
+			        "<rect x='5' y='3' width='80' height='22' rx='11' ry='11' fill='" & KolorTla & "'/>" &
+			        "<text x='45' y='18' font-family='Segoe UI, sans-serif' font-size='12' font-weight='600' fill='" & KolorTekstu & "' text-anchor='middle'>" &
+			            Tekst &
+			        "</text>" &
+			    "</svg>"
+			)
+			```
+		lineageTag: 2361a732-8f94-4b19-bd15-aab5235167fb
+		dataCategory: ImageUrl
+
 	column Column
 		isHidden
 		formatString: 0

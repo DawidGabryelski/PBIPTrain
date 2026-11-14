@@ -1,19 +1,19 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
-  "name": "6f008076562e8d0ea3c7",
+  "name": "05f8cb27631829e463c4",
   "position": {
     "x": 0,
     "y": 0,
     "z": 0,
-    "height": 300,
-    "width": 400,
+    "height": 1079.9070095103909,
+    "width": 1919.5942233180697,
     "tabOrder": 0
   },
   "visual": {
     "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Rows": {
+        "Columns": {
           "projections": [
             {
               "field": {
@@ -30,6 +30,25 @@
               "nativeQueryRef": "Year",
               "active": true
             },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Date"
+                    }
+                  },
+                  "Property": "Quarter"
+                }
+              },
+              "queryRef": "Date.Quarter",
+              "nativeQueryRef": "Quarter",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
             {
               "field": {
                 "Column": {
@@ -62,6 +81,36 @@
               },
               "queryRef": "MeasureFolder.Sales Amount",
               "nativeQueryRef": "Sales Amount"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasureFolder"
+                    }
+                  },
+                  "Property": "% Of Year"
+                }
+              },
+              "queryRef": "MeasureFolder.% of year",
+              "nativeQueryRef": "% Of Quarter",
+              "displayName": "% Of Quarter"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customer Sales"
+                    }
+                  },
+                  "Property": "MoM Pill"
+                }
+              },
+              "queryRef": "Customer Sales.MoM Pill",
+              "nativeQueryRef": "Month Over Month",
+              "displayName": "Month Over Month"
             }
           ]
         }
@@ -71,6 +120,21 @@
       {
         "roles": [
           "Rows"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "Date.Month"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          }
+        ],
+        "root": {}
+      },
+      {
+        "roles": [
+          "Columns"
         ],
         "levels": [
           {
@@ -94,7 +158,7 @@
           },
           {
             "queryRefs": [
-              "Date.Month"
+              "Date.Quarter"
             ],
             "isCollapsed": true,
             "isPinned": true
@@ -159,6 +223,33 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "rowSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "imageHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "30D"
+                }
+              }
+            },
+            "imageWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "60D"
                 }
               }
             }
