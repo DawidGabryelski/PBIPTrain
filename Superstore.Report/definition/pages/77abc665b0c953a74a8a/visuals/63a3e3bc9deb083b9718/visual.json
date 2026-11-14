@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
-  "name": "05f8cb27631829e463c4",
+  "name": "63a3e3bc9deb083b9718",
   "position": {
     "x": 0,
     "y": 0,
     "z": 0,
-    "height": 1079.9070095103909,
-    "width": 1919.5942233180697,
+    "height": 914,
+    "width": 1815,
     "tabOrder": 0
   },
   "visual": {
@@ -80,7 +80,8 @@
                 }
               },
               "queryRef": "MeasureFolder.Sales Amount",
-              "nativeQueryRef": "Sales Amount"
+              "nativeQueryRef": "Sales Amount",
+              "format": "\\$#,0;(\\$#,0);\\$#,0"
             },
             {
               "field": {
@@ -102,7 +103,7 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Customer Sales"
+                      "Entity": "MeasureFolder"
                     }
                   },
                   "Property": "MoM Pill"
@@ -222,7 +223,7 @@
             "columnSubtotals": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -232,7 +233,28 @@
                   "Value": "true"
                 }
               }
+            },
+            "perRowLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             }
+          }
+        },
+        {
+          "properties": {
+            "levelSubtotalEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Date.Month"
           }
         }
       ],
@@ -242,7 +264,7 @@
             "imageHeight": {
               "expr": {
                 "Literal": {
-                  "Value": "30D"
+                  "Value": "40D"
                 }
               }
             },
@@ -250,6 +272,111 @@
               "expr": {
                 "Literal": {
                   "Value": "60D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'fixedWidth'"
+                }
+              }
+            },
+            "defaultColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "96D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0.2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rowHeaders": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 5,
+                      "Percent": -0.5
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
                 }
               }
             }

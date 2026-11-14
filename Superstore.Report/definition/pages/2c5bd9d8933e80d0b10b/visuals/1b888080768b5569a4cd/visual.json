@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "1b888080768b5569a4cd",
   "position": {
-    "x": 705.51039098274043,
-    "y": 86.565692145121517,
+    "x": 1030.131736526946,
+    "y": 186.11623811201127,
     "z": 1000,
-    "height": 314.52201479394154,
-    "width": 526.60796054948923,
+    "height": 440,
+    "width": 820,
     "tabOrder": 1000
   },
   "visual": {
@@ -335,6 +335,27 @@
                   "Value": "1L"
                 }
               }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
             }
           }
         }
@@ -346,6 +367,20 @@
               "expr": {
                 "Literal": {
                   "Value": "'Verdana'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -374,7 +409,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "17D"
                 }
               }
             },
@@ -402,6 +437,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Cosumer segment compared among diffrent measures'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
                 }
               }
             }

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6571694ad207450bed01",
   "position": {
-    "x": 122.63473053892216,
-    "y": 428.50017611835153,
+    "x": 123.35611130679817,
+    "y": 686.033110250088,
     "z": 3000,
-    "height": 266.91088411412471,
-    "width": 1110.9263825290595,
+    "height": 357.08348009862624,
+    "width": 1726.9855582951743,
     "tabOrder": 3000
   },
   "visual": {
@@ -106,7 +106,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "15D"
                 }
               }
             },
@@ -114,6 +114,62 @@
               "expr": {
                 "Literal": {
                   "Value": "'Verdana'"
+                }
+              }
+            },
+            "roundRange": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "logAxisScale": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "invertAxis": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "switchAxisPosition": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "axisStyle": {
+              "expr": {
+                "Literal": {
+                  "Value": "'showTitleOnly'"
+                }
+              }
+            },
+            "titleFontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verdana'"
+                }
+              }
+            },
+            "titleFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
                 }
               }
             }
@@ -141,6 +197,32 @@
                   }
                 }
               }
+            },
+            "areaMatchStrokeColor": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "areaColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 4,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "strokeWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
             }
           }
         },
@@ -156,7 +238,7 @@
             "markerSize": {
               "expr": {
                 "Literal": {
-                  "Value": "7D"
+                  "Value": "12D"
                 }
               }
             }
@@ -200,7 +282,7 @@
             "markerSize": {
               "expr": {
                 "Literal": {
-                  "Value": "7D"
+                  "Value": "12D"
                 }
               }
             }
@@ -244,7 +326,7 @@
             "markerSize": {
               "expr": {
                 "Literal": {
-                  "Value": "7D"
+                  "Value": "12D"
                 }
               }
             }
@@ -288,7 +370,7 @@
             "markerSize": {
               "expr": {
                 "Literal": {
-                  "Value": "7D"
+                  "Value": "12D"
                 }
               }
             }
@@ -376,6 +458,17 @@
               }
             ]
           }
+        },
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90D"
+                }
+              }
+            }
+          }
         }
       ],
       "markers": [
@@ -397,6 +490,13 @@
                       "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "borderWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
                 }
               }
             }
@@ -448,6 +548,13 @@
                   }
                 }
               }
+            },
+            "borderWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
             }
           },
           "selector": {
@@ -497,6 +604,13 @@
                   }
                 }
               }
+            },
+            "borderWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
             }
           },
           "selector": {
@@ -544,6 +658,13 @@
                       "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "borderWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
                 }
               }
             }

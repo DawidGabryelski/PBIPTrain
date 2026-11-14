@@ -23,9 +23,9 @@ function ValuePill =
 		                ISBLANK(Amount),
 		                BLANK(),
 		                "data:image/svg+xml;utf8," &
-		                "<svg xmlns='http://www.w3.org/2000/svg' width='90' height='26'>" &
-		                    "<rect x='5' y='3' width='120' height='40' rx='11' ry='11' fill='" & FillColor & "'/>" &
-		                    "<text x='45' y='21' font-family='Segoe UI, sans-serif' font-size='18' font-weight='600' fill='" & TextColor & "' text-anchor='middle'>" &
+		                "<svg xmlns='http://www.w3.org/2000/svg' width='90' height='35'>" &
+		                    "<rect x='5' y='3' width='85' height='30' rx='11' ry='11' fill='" & FillColor & "'/>" &
+		                    "<text x='45' y='25' font-family='Segoe UI, sans-serif' font-size='18' font-weight='500' fill='" & TextColor & "' text-anchor='middle'>" &
 		                        TextString &
 		                    "</text>" &
 		                "</svg>"

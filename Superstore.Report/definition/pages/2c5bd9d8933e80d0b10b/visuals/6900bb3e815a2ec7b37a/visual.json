@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6900bb3e815a2ec7b37a",
   "position": {
-    "x": 122.63473053892216,
-    "y": 86.565692145121517,
+    "x": 123.35611130679817,
+    "y": 186.11623811201127,
     "z": 0,
-    "height": 314.52201479394154,
-    "width": 543.92109897851356,
+    "height": 440,
+    "width": 820,
     "tabOrder": 0
   },
   "visual": {
@@ -53,12 +53,12 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Total Transactions"
+                  "Property": "Average Order Value"
                 }
               },
-              "queryRef": "MeasureFolder.Total Transactions",
-              "nativeQueryRef": "Total Transactions",
-              "displayName": "Total Transactions"
+              "queryRef": "MeasureFolder.Average Order Value",
+              "nativeQueryRef": "Average Order Value",
+              "displayName": "Average Order Value"
             }
           ],
           "fieldParameters": [
@@ -90,7 +90,7 @@
                     "Entity": "MeasureFolder"
                   }
                 },
-                "Property": "Total Transactions"
+                "Property": "Average Order Value"
               }
             },
             "direction": "Descending"
@@ -105,7 +105,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "166.83058754390987D"
+                  "Value": "240.56128090034466D"
                 }
               }
             }
@@ -119,7 +119,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "146.12758114445003D"
+                  "Value": "226.12329853669496D"
                 }
               }
             }
@@ -147,7 +147,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "185D"
+                  "Value": "239.27327699334498D"
                 }
               }
             }
@@ -161,7 +161,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "184.5195241361638D"
+                  "Value": "303.6239739541121D"
                 }
               }
             }
@@ -177,7 +177,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "17D"
                 }
               }
             },
@@ -417,7 +417,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "14D"
                 }
               }
             }

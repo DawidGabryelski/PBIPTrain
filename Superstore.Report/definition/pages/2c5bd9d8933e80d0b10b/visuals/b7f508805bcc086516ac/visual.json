@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "b7f508805bcc086516ac",
   "position": {
-    "x": 122.63473053892216,
-    "y": 33.183515322296586,
+    "x": 123.35611130679817,
+    "y": 123.35611130679817,
     "z": 2000,
-    "height": 40.397323001056712,
-    "width": 543.92109897851356,
+    "height": 41.118703768932718,
+    "width": 820.20993307502636,
     "tabOrder": 2000
   },
   "visual": {
@@ -68,7 +68,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''MeasureFolder''[Total Transactions]'"
+                                "Value": "'''MeasureFolder''[Average Order Value]'"
                               }
                             }
                           ]
@@ -96,7 +96,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''MeasureFolder''[Total Transactions]'"
+                                      "Value": "'''MeasureFolder''[Average Order Value]'"
                                     }
                                   }
                                 ]
@@ -120,7 +120,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "Total Transactions"
+                            "0": "Average Order Value"
                           }
                         ]
                       }

@@ -1,10 +1,6 @@
 table 'Customer Sales'
 	lineageTag: 55b02406-6f13-4f00-80cf-5ea3c114bf01
 
-	measure 'MoM Pill' = ValuePill([MoM],"#D8FFC5","#4ADD82","#FFE7F0","#FA699E")
-		lineageTag: db4cbd38-8ebe-4dc2-a454-c762d152e14b
-		dataCategory: ImageUrl
-
 	column 'Customer Sales'
 		lineageTag: c1790e12-b8fe-49b1-9858-fbc0eb9829ac
 		summarizeBy: none
