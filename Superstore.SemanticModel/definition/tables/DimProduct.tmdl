@@ -3,10 +3,13 @@ table DimProduct
 
 	column ProductID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 16f894a4-cb4b-46d2-bf2d-d910b1f45176
 		summarizeBy: none
 		sourceColumn: ProductID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 

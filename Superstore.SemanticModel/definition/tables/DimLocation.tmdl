@@ -3,10 +3,13 @@ table DimLocation
 
 	column LocationID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 8c2e3486-6b34-4102-90ec-6ba896795385
 		summarizeBy: none
 		sourceColumn: LocationID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
