@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "77abc665b0c953a74a8a",
-  "displayName": "Strona 1",
+  "displayName": "TOOLTIP",
   "displayOption": "ActualSize",
   "height": 300,
   "width": 400,

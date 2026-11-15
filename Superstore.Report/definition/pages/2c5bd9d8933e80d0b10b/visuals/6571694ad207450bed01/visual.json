@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6571694ad207450bed01",
   "position": {
-    "x": 123.35611130679817,
-    "y": 686.033110250088,
-    "z": 3000,
-    "height": 357.08348009862624,
-    "width": 1726.9855582951743,
-    "tabOrder": 3000
+    "x": 238.05565339908418,
+    "y": 714.16696019725248,
+    "z": 0,
+    "height": 324.62134554420567,
+    "width": 820.20993307502636,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "areaChart",
