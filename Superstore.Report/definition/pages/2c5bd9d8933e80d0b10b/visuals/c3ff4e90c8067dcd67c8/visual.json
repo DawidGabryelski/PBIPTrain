@@ -3,9 +3,9 @@
   "name": "c3ff4e90c8067dcd67c8",
   "position": {
     "x": 1118.8615709756957,
-    "y": 289.99506868615708,
+    "y": 136.34096512856638,
     "z": 4000,
-    "height": 47.611130679816839,
+    "height": 49.775272983444871,
     "width": 759.61394857344135,
     "tabOrder": 0
   },
@@ -68,7 +68,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''MeasureFolder''[Total Profit]'"
+                                "Value": "'''MeasureFolder''[Average Order Value]'"
                               }
                             }
                           ]
@@ -96,7 +96,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''MeasureFolder''[Total Profit]'"
+                                      "Value": "'''MeasureFolder''[Average Order Value]'"
                                     }
                                   }
                                 ]
@@ -120,7 +120,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "Total Profit"
+                            "0": "Average Order Value"
                           }
                         ]
                       }

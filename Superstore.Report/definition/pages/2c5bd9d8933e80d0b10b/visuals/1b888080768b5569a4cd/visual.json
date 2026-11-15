@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "1b888080768b5569a4cd",
   "position": {
-    "x": 1118.8615709756957,
-    "y": 365.7400493131384,
+    "x": 1119.0243642657438,
+    "y": 226.38157369191853,
     "z": 1000,
-    "height": 673.04825642831986,
-    "width": 757.44980626981328,
+    "height": 811.6607642124884,
+    "width": 756.44574623884978,
     "tabOrder": 1000
   },
   "visual": {
@@ -60,12 +60,12 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Total Profit"
+                  "Property": "Average Order Value"
                 }
               },
-              "queryRef": "MeasureFolder.Total Profit",
-              "nativeQueryRef": "Total Profit",
-              "displayName": "Total Profit"
+              "queryRef": "MeasureFolder.Average Order Value",
+              "nativeQueryRef": "Average Order Value",
+              "displayName": "Average Order Value"
             }
           ],
           "fieldParameters": [
@@ -96,7 +96,7 @@
                     "Entity": "MeasureFolder"
                   }
                 },
-                "Property": "Total Profit"
+                "Property": "Average Order Value"
               }
             },
             "direction": "Descending"
