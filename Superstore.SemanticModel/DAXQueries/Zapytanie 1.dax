@@ -1,0 +1,48 @@
+EVALUATE
+VAR ProductSales =
+    SUMMARIZECOLUMNS(
+        DimProduct[Category],
+        DimProduct[Sub-Category],
+        DimProduct[Product Name],
+        "Sales", [Sales Amount]
+    )
+
+VAR TotalSales =
+    SUMX(ProductSales, [Sales])
+
+VAR Cumulative =
+    ADDCOLUMNS(
+        ProductSales,
+        "Rank", RANKX(ProductSales, [Sales], , DESC, DENSE),
+        "RunningSum",
+            SUMX(
+                WINDOW(
+                    1, ABS,
+                    0, REL,
+                    ProductSales,
+                    ORDERBY([Sales], DESC, DimProduct[Product Name], ASC)
+                ),
+                [Sales]
+            )
+    )
+
+VAR ABC_Result =
+    ADDCOLUMNS(
+        Cumulative,
+        "PRC", DIVIDE([Sales], TotalSales),
+        "Cumulative%", DIVIDE([RunningSum], TotalSales),
+        "ABC Class",
+            VAR CumPct = DIVIDE([RunningSum], TotalSales)
+            RETURN
+                SWITCH(
+                    TRUE(),
+                    CumPct <= 0.80, "A",
+                    CumPct <= 0.95, "B",
+                    "C"
+                )
+    )
+
+RETURN
+    ABC_Result
+ORDER BY
+    [RunningSum] ASC
