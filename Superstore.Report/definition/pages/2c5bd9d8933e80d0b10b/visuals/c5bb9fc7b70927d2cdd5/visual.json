@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "c5bb9fc7b70927d2cdd5",
+  "position": {
+    "x": 1206,
+    "y": 90,
+    "z": 1000,
+    "height": 380,
+    "width": 664
+  },
+  "visualGroup": {
+    "displayName": "Line Chart",
+    "groupMode": "ScaleMode"
+  }
+}

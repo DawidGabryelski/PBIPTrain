@@ -2,7 +2,9 @@
   "version": "1.0.0",
   "tabOrder": [
     "Skrypt 1",
-    "Skrypt 2"
+    "Skrypt 2",
+    "Skrypt 3",
+    "Skrypt 4"
   ],
-  "defaultTab": "Skrypt 2"
+  "defaultTab": "Skrypt 4"
 }

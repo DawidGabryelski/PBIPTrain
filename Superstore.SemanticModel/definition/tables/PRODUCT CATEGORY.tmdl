@@ -1,0 +1,19 @@
+table 'PRODUCT CATEGORY'
+	lineageTag: dee4422b-be5d-4c1d-80eb-4b3306240c04
+
+	column Category
+		lineageTag: 92e17ca3-e90c-4c5c-8e8c-3de082208ddc
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: DimProduct[Category]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'PRODUCT CATEGORY' = calculated
+		mode: import
+		source = ```
+				VALUES(DimProduct[Category]) 
+				```
+
+	annotation PBI_Id = a7384a2bb6534160bd3f50929c4ff581
+

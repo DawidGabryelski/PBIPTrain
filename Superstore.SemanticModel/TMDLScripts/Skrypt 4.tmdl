@@ -1,0 +1,64 @@
+createOrReplace
+
+	ref table MeasureFolder
+
+		measure 'Sales Amount' = SUM(FactSales[Sales])
+			formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
+			lineageTag: 9041bfe9-db86-48d2-86bd-2373306d7fc2
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+		measure 'Sales PY' =
+				
+				CALCULATE(
+				    [Sales Amount],
+				    DATEADD('Date'[Date], -12, MONTH)
+				)
+			formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
+			lineageTag: a61e89e1-9380-4c23-b0e3-8272eee2a210
+
+		measure 'Total Discount' = SUM(FactSales[Discount])
+			formatString: "$"#,0.## ;-"$"#,0.##\ ;"$"#,0.##\
+			lineageTag: 3f965c7b-7398-4097-bea4-72c2dc7ffeb9
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+		measure 'Total Profit' = SUM(FactSales[Profit])
+			formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
+			lineageTag: 2d39f9dc-9066-49d8-9b2f-296a61ff15a1
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+		measure 'Total Quantity' = SUM(FactSales[Quantity])
+			formatString: 0
+			lineageTag: fef3debb-fd29-463f-834d-39d944ed4831
+
+		measure 'Total Transactions' = COUNTROWS(FactSales)
+			formatString: 0
+			lineageTag: 09ed7d01-adc4-4bc0-9652-696c1d9db75b
+
+	ref table Date
+
+		measure _ShowValueForDates =
+				
+				VAR __LastDateWithData =
+				    CALCULATE (
+				        MAXX ( { MAX ( 'FactSales'[OrderDate] ), MAX ( 'FactSales'[ShipDate] ), MAX ( 'DimDate'[Date] ) }, ''[Value] ),
+				        REMOVEFILTERS ()
+				    )
+				VAR __FirstDateVisible =
+				    MIN ( 'Date'[Date] )
+				VAR __Result =
+				    __FirstDateVisible <= __LastDateWithData
+				RETURN
+				    __Result
+			isHidden
+			displayFolder: Hidden Time Intelligence
+			lineageTag: dc8b9d38-4b84-4c93-8df3-0bb8b9e64ae6
+
+			annotation SQLBI_Template = TimeIntelligence
+
+			annotation SQLBI_TimeIntelligence = Standard
+
+			annotation SQLBI_CalendarType = Calendar
+

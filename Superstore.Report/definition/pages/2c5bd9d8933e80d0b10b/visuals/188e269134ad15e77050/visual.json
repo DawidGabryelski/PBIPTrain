@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "188e269134ad15e77050",
   "position": {
-    "x": 456,
-    "y": 570,
+    "x": 31.288510185061913,
+    "y": 701.230728265211,
     "z": 0,
-    "height": 232,
-    "width": 610,
+    "height": 348.42691088411414,
+    "width": 660.06340260655156,
     "tabOrder": 0
   },
   "visual": {
@@ -43,7 +43,7 @@
               },
               "queryRef": "DimProduct.Sub-Category",
               "nativeQueryRef": "Sub-Category",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -86,20 +86,6 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Total Profit"
-                }
-              },
-              "queryRef": "MeasureFolder.Total Profit",
-              "nativeQueryRef": "Total Profit"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasureFolder"
-                    }
-                  },
                   "Property": "Total Transactions"
                 }
               },
@@ -119,6 +105,20 @@
               },
               "queryRef": "MeasureFolder.Total Quantity",
               "nativeQueryRef": "Total Quantity"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasureFolder"
+                    }
+                  },
+                  "Property": "Total Profit"
+                }
+              },
+              "queryRef": "MeasureFolder.Total Profit",
+              "nativeQueryRef": "Total Profit"
             }
           ]
         }
@@ -176,9 +176,60 @@
             "isPinned": true
           }
         ],
-        "root": {}
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Furniture'"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
       }
     ],
+    "objects": {
+      "subTotals": [
+        {
+          "properties": {
+            "columnSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "rowSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Macież'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "isHidden": true
 }

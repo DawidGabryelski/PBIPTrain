@@ -16,7 +16,7 @@ table MeasureFolder
 		lineageTag: 09ed7d01-adc4-4bc0-9652-696c1d9db75b
 
 	measure 'Total Discount' = SUM(FactSales[Discount])
-		formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
+		formatString: "$"#,0.## ;-"$"#,0.##\ ;"$"#,0.##\
 		lineageTag: 3f965c7b-7398-4097-bea4-72c2dc7ffeb9
 
 		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
@@ -26,6 +26,41 @@ table MeasureFolder
 		lineageTag: 2d39f9dc-9066-49d8-9b2f-296a61ff15a1
 
 		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+	measure 'Sales PY' =
+			
+			CALCULATE(
+			    [Sales Amount],
+			    DATEADD('Date'[Date], -12, MONTH)
+			)
+		formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
+		lineageTag: a61e89e1-9380-4c23-b0e3-8272eee2a210
+
+	measure YoY% = DIVIDE([Sales Amount] - [Sales PY],[Sales Amount])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: bed5eef9-bd6e-4f5a-8204-d13821b1a41e
+
+	measure 'Line Color' = ```
+			
+			VAR CurrentCategory = SELECTEDVALUE('PRODUCT CATEGORY'[Category])
+			VAR LineColor = 
+			    SWITCH(
+			        TRUE(),
+			        CurrentCategory = "Furniture", "#9AA6B2",
+			        CurrentCategory = "Office Supplies", "#BCCCDC",
+			        CurrentCategory = "Technology", "#D9EAFD",
+			        "#000000"
+			        )
+			VAR Result = 
+			    IF(
+			        HASONEVALUE(DimProduct[Category]),
+			        LineColor
+			    )
+			RETURN Result
+			```
+		lineageTag: 0ecbd3d8-7c3c-4ac9-bc9d-6661111be662
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column Column
 		isHidden
