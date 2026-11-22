@@ -2162,6 +2162,16 @@ cultureInfo pl-PL
 			            },
 			            "Weight": 0.714
 			          }
+			        },
+			        {
+			          "Product Category": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -3452,16 +3462,6 @@ cultureInfo pl-PL
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.491
-			          }
-			        },
-			        {
-			          "measure": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
 			          }
 			        },
 			        {
@@ -7399,128 +7399,6 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
-			    "measure_folder.line_color": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "MeasureFolder",
-			          "ConceptualProperty": "Line Color"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "line color": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "color": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "line hue": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.5
-			          }
-			        },
-			        {
-			          "hue": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.491
-			          }
-			        },
-			        {
-			          "line tint": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "line shade": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "line dye": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "line paint": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "line pigment": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "tint": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "shade": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "dye": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        }
-			      ]
-			    },
 			    "measure_folder.entity__YoY_FormatString": {
 			      "Definition": {
 			        "Binding": {
@@ -7579,179 +7457,554 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
-			    "product_category": {
+			    "displayed_measure": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "PRODUCT CATEGORY"
+			          "ConceptualEntity": "Displayed Measure"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "product category": {
+			          "displayed measure": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "product classification": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.75
+			          "measure": {
+			            "State": "Generated",
+			            "Weight": 0.97
 			          }
 			        },
 			        {
-			          "product class": {
+			          "displayed degree": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.727
+			            "Weight": 0.5
 			          }
 			        },
 			        {
-			          "product group": {
+			          "displayed quantity": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.727
+			            "Weight": 0.5
 			          }
 			        },
 			        {
-			          "product type": {
+			          "displayed quota": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.727
+			            "Weight": 0.5
 			          }
 			        },
 			        {
-			          "product grouping": {
+			          "displayed extent": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.727
+			            "Weight": 0.5
 			          }
 			        },
 			        {
-			          "product kind": {
+			          "degree": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.727
+			            "Weight": 0.491
 			          }
 			        },
 			        {
-			          "artifact category": {
+			          "quota": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.6
+			            "Weight": 0.491
 			          }
 			        },
 			        {
-			          "item category": {
+			          "extent": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.582
+			            "Weight": 0.491
 			          }
 			        },
 			        {
-			          "merchandise category": {
+			          "displayed amount": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.582
+			            "Weight": 0.485
 			          }
 			        },
 			        {
-			          "produce category": {
+			          "displayed portion": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.582
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "displayed ration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
 			          }
 			        }
 			      ]
 			    },
-			    "product_category.category": {
+			    "displayed_measure.displayed_measure": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "PRODUCT CATEGORY",
-			          "ConceptualProperty": "Category"
+			          "ConceptualEntity": "Displayed Measure",
+			          "ConceptualProperty": "Displayed Measure"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "category": {
+			          "displayed measure": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "class": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.714
+			          "displayed measure name": {
+			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "type": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.714
+			          "measure": {
+			            "State": "Generated",
+			            "Weight": 0.97
 			          }
 			        },
 			        {
-			          "grouping": {
+			          "displayed degree": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.714
+			            "Weight": 0.5
 			          }
 			        },
 			        {
-			          "kind": {
+			          "displayed quantity": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.714
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "displayed quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "displayed extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "displayed amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "displayed portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "displayed ration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "displayed_measure.pola_displayed_measure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Displayed Measure",
+			          "ConceptualProperty": "Pola: Displayed Measure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pola: displayed measure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pola: displayed degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "pola: displayed quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "pola: displayed quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "pola: displayed extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "pola: displayed amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: displayed portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: displayed ration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: displayed size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "displayed_measure.kolejność_displayed_measure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Displayed Measure",
+			          "ConceptualProperty": "Kolejność Displayed Measure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kolejność displayed measure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kolejność displayed degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "kolejność displayed quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "kolejność displayed quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "kolejność displayed extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "kolejność displayed amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność displayed portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność displayed ration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność displayed size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
 			          }
 			        }
 			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "dim_product_category_hierarchia_category_has_dim_product_category_hierarchia_subcategory": {
+			      "Binding": {
+			        "ConceptualEntity": "DimProduct"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_product.category_hierarchia.category": {
+			          "Target": {
+			            "Entity": "dim_product.category_hierarchia.category"
+			          }
+			        },
+			        "dim_product.category_hierarchia.subcategory": {
+			          "Target": {
+			            "Entity": "dim_product.category_hierarchia.subcategory"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product.category_hierarchia.category"
+			            },
+			            "Object": {
+			              "Role": "dim_product.category_hierarchia.subcategory"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "categories_have_subcategories"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product.category_hierarchia.subcategory"
+			            },
+			            "Object": {
+			              "Role": "dim_product.category_hierarchia.category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "subcategories_have_categories"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_product.category_hierarchia.subcategory"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_product.category_hierarchia.category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "subcategories_are_in_categories"
+			        }
+			      ]
+			    },
+			    "dim_product_category_hierarchia_has_product_name": {
+			      "Binding": {
+			        "ConceptualEntity": "DimProduct"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_product.category_hierarchia": {
+			          "Target": {
+			            "Entity": "dim_product.category_hierarchia"
+			          }
+			        },
+			        "dim_product.category_hierarchia.product_name": {
+			          "Target": {
+			            "Entity": "dim_product.category_hierarchia.product_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product.category_hierarchia"
+			            },
+			            "Object": {
+			              "Role": "dim_product.category_hierarchia.product_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "category_hierarchias_have_product_names"
+			        }
+			      ]
+			    },
 			    "dim_product_category_hierarchia_has_subcategory": {
 			      "Binding": {
 			        "ConceptualEntity": "DimProduct"
@@ -8140,20 +8393,20 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
-			    "product_category_has_category": {
+			    "displayed_measure_has_displayed_measure": {
 			      "Binding": {
-			        "ConceptualEntity": "PRODUCT CATEGORY"
+			        "ConceptualEntity": "Displayed Measure"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "product_category": {
+			        "displayed_measure": {
 			          "Target": {
-			            "Entity": "product_category"
+			            "Entity": "displayed_measure"
 			          }
 			        },
-			        "product_category.category": {
+			        "displayed_measure.displayed_measure": {
 			          "Target": {
-			            "Entity": "product_category.category"
+			            "Entity": "displayed_measure.displayed_measure"
 			          }
 			        }
 			      },
@@ -8161,48 +8414,28 @@ cultureInfo pl-PL
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "product_category"
+			              "Role": "displayed_measure"
 			            },
 			            "Object": {
-			              "Role": "product_category.category"
+			              "Role": "displayed_measure.displayed_measure"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "product_categories_have_categories"
-			        }
-			      ]
-			    },
-			    "product_category_has_measure_folder_line_color": {
-			      "Binding": {
-			        "ConceptualEntity": "PRODUCT CATEGORY"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "product_category": {
-			          "Target": {
-			            "Entity": "product_category"
-			          }
+			          "ID": "displayed_measures_have_displayed_measures"
 			        },
-			        "measure_folder.line_color": {
-			          "Target": {
-			            "Entity": "measure_folder.line_color"
-			          }
-			        }
-			      },
-			      "Phrasings": [
 			        {
-			          "Attribute": {
+			          "Name": {
 			            "Subject": {
-			              "Role": "product_category"
+			              "Role": "displayed_measure"
 			            },
-			            "Object": {
-			              "Role": "measure_folder.line_color"
+			            "Name": {
+			              "Role": "displayed_measure.displayed_measure"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "product_categories_have_line_color"
+			          "ID": "displayed_measures_are_names_IDs_of_displayed_measures"
 			        }
 			      ]
 			    },
@@ -9957,105 +10190,6 @@ cultureInfo pl-PL
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "product_names_are_names_IDs_of_dim_products"
-			        }
-			      ]
-			    },
-			    "dim_product_category_hierarchia_has_product_name": {
-			      "Binding": {
-			        "ConceptualEntity": "DimProduct"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_product.category_hierarchia": {
-			          "Target": {
-			            "Entity": "dim_product.category_hierarchia"
-			          }
-			        },
-			        "dim_product.category_hierarchia.product_name": {
-			          "Target": {
-			            "Entity": "dim_product.category_hierarchia.product_name"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_product.category_hierarchia"
-			            },
-			            "Object": {
-			              "Role": "dim_product.category_hierarchia.product_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "category_hierarchias_have_product_names"
-			        }
-			      ]
-			    },
-			    "dim_product_category_hierarchia_category_has_dim_product_category_hierarchia_subcategory": {
-			      "Binding": {
-			        "ConceptualEntity": "DimProduct"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_product.category_hierarchia.category": {
-			          "Target": {
-			            "Entity": "dim_product.category_hierarchia.category"
-			          }
-			        },
-			        "dim_product.category_hierarchia.subcategory": {
-			          "Target": {
-			            "Entity": "dim_product.category_hierarchia.subcategory"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_product.category_hierarchia.category"
-			            },
-			            "Object": {
-			              "Role": "dim_product.category_hierarchia.subcategory"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "categories_have_subcategories"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_product.category_hierarchia.subcategory"
-			            },
-			            "Object": {
-			              "Role": "dim_product.category_hierarchia.category"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "subcategories_have_categories"
-			        },
-			        {
-			          "Preposition": {
-			            "Subject": {
-			              "Role": "dim_product.category_hierarchia.subcategory"
-			            },
-			            "Prepositions": [
-			              {
-			                "in": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "Object": {
-			              "Role": "dim_product.category_hierarchia.category"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "subcategories_are_in_categories"
 			        }
 			      ]
 			    },

@@ -2,11 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "78a58ab057ebc790a204",
   "position": {
-    "x": 0,
-    "y": 0,
-    "z": 0,
-    "height": 380.88904543853471,
-    "width": 663.903694341421
+    "x": 1205.4272631208171,
+    "y": 138.50510743219442,
+    "z": 1000,
+    "height": 367.90419161676647,
+    "width": 664.3916872138077,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "lineChart",
@@ -585,9 +586,21 @@
             }
           }
         }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'f8ea0b4f7b1a41e9a89e'"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "parentGroupName": "c5bb9fc7b70927d2cdd5"
+  }
 }

@@ -40,28 +40,6 @@ table MeasureFolder
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: bed5eef9-bd6e-4f5a-8204-d13821b1a41e
 
-	measure 'Line Color' = ```
-			
-			VAR CurrentCategory = SELECTEDVALUE('PRODUCT CATEGORY'[Category])
-			VAR LineColor = 
-			    SWITCH(
-			        TRUE(),
-			        CurrentCategory = "Furniture", "#9AA6B2",
-			        CurrentCategory = "Office Supplies", "#BCCCDC",
-			        CurrentCategory = "Technology", "#D9EAFD",
-			        "#000000"
-			        )
-			VAR Result = 
-			    IF(
-			        HASONEVALUE(DimProduct[Category]),
-			        LineColor
-			    )
-			RETURN Result
-			```
-		lineageTag: 0ecbd3d8-7c3c-4ac9-bc9d-6661111be662
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
 	column Column
 		isHidden
 		formatString: 0

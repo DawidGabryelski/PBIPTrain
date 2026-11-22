@@ -4,7 +4,7 @@
   "position": {
     "x": 1206,
     "y": 540,
-    "z": 2000,
+    "z": 3000,
     "height": 490,
     "width": 664,
     "tabOrder": 1000
@@ -291,6 +291,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Year over Year % by product category'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

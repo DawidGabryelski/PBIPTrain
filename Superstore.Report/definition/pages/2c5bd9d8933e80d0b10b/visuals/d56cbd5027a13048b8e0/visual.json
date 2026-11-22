@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "d56cbd5027a13048b8e0",
   "position": {
-    "x": 20,
-    "y": 596,
-    "z": 3000,
-    "height": 434,
-    "width": 1160,
+    "x": 257.53293413173651,
+    "y": 541.0355759070095,
+    "z": 5000,
+    "height": 489.0961606199366,
+    "width": 917.59633673828807,
     "tabOrder": 2000
   },
   "visual": {
@@ -66,12 +66,12 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Total Quantity"
+                  "Property": "Total Transactions"
                 }
               },
-              "queryRef": "MeasureFolder.Total Quantity",
-              "nativeQueryRef": "Total Quantity",
-              "displayName": "Total Quantity"
+              "queryRef": "MeasureFolder.Total Transactions",
+              "nativeQueryRef": "Total Transactions",
+              "displayName": "Total Transactions"
             }
           ],
           "fieldParameters": [
@@ -103,7 +103,7 @@
                     "Entity": "MeasureFolder"
                   }
                 },
-                "Property": "Total Quantity"
+                "Property": "Total Transactions"
               }
             },
             "direction": "Descending"
@@ -126,6 +126,25 @@
               "expr": {
                 "Literal": {
                   "Value": "15D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 4,
+                      "Percent": -0.25
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -158,7 +177,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "652D"
+                  "Value": "378.5289767188773D"
                 }
               }
             }
@@ -351,6 +370,51 @@
             "metadata": "MeasureFolder.Total Quantity"
           }
         }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "gridHorizontal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridHorizontalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "gridHorizontalWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -367,7 +431,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'TOP 10 PRODUCTS COMPARED AMONG DIFFRENT MEASURES'"
+                  "Value": "'TOP 10 PRODUCTS EVRY YEAR COMPARED AMONG DIFFRENT MEASURES'"
                 }
               }
             },

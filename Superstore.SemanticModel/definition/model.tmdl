@@ -72,7 +72,6 @@ ref table TimeInteligence
 ref table Date
 ref table MeasureFolder
 ref table 'Time Operations'
-ref table 'PRODUCT CATEGORY'
 ref table 'Displayed Measure'
 
 ref cultureInfo pl-PL

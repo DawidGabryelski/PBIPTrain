@@ -4,7 +4,7 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 576.79825261786232,
+        "x": 236.75740839136762,
         "y": 0
       },
       "nodes": [
@@ -160,18 +160,6 @@
           "nodeLineageTag": "8687319f-3003-40ee-a6d0-f6c202581a61",
           "size": {
             "height": 251.14563503418998,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 1932.7501412660233,
-            "y": 464.93232967437882
-          },
-          "nodeIndex": "PRODUCT CATEGORY",
-          "size": {
-            "height": 200,
             "width": 234
           },
           "zIndex": 0

@@ -3,11 +3,9 @@ table 'Time Operations'
 
 	calculationGroup
 
-		calculationItem CurrentMeasure = SELECTEDMEASURE()
+		calculationItem CurrentState = SELECTEDMEASURE()
 
-		calculationItem YTD = CALCULATE(SELECTEDMEASURE(), DATESYTD('Date'[Date]))
-
-		calculationItem YoY% =
+		calculationItem YearOverYear% =
 				
 				VAR cur = SELECTEDMEASURE()
 				VAR py = CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR('Date'[Date]))
@@ -15,7 +13,7 @@ table 'Time Operations'
 
 			formatStringDefinition = "0.0%"
 
-		calculationItem PY = CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR('Date'[Date]))
+		calculationItem PreviousYear = CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR('Date'[Date]))
 
 	column 'Time Operations'
 		dataType: string
