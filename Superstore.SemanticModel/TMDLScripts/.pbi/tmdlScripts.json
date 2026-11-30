@@ -1,7 +1,8 @@
 {
   "version": "1.0.0",
   "tabOrder": [
-    "Skrypt 1"
+    "Skrypt 1",
+    "Skrypt 2"
   ],
-  "defaultTab": "Skrypt 1"
+  "defaultTab": "Skrypt 2"
 }

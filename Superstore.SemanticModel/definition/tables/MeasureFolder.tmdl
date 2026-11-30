@@ -1,0 +1,95 @@
+table MeasureFolder
+	lineageTag: 1ec31e93-c639-48a9-a4fc-7f4e82564085
+
+	measure 'Sales Amount' = SUM(FactSales[Sales])
+		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
+		lineageTag: 4c110ea5-5050-413a-be29-82c56573f7d5
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+	measure 'Total Quantity' = SUM(FactSales[Quantity])
+		formatString: 0
+		lineageTag: 41ed74d4-bad4-44cb-a672-a6083255dcd8
+
+	measure 'Total Transactions' = COUNTROWS(FactSales)
+		formatString: 0
+		lineageTag: 6121106d-2c89-41df-b172-b87eb58d1bb1
+
+	measure 'Total Discount' = Sum(FactSales[Discount])
+		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
+		lineageTag: 8cc07598-3f1a-4c03-b351-29ff1ad0d31d
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+	measure 'Total Profit' = SUM(FactSales[Profit])
+		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
+		lineageTag: 84cd10f8-01f4-4930-aae0-db911c157791
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+	measure 'Average Order Value' = DIVIDE([Sales Amount],[Total Transactions])
+		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
+		lineageTag: 73c022c7-a42d-477e-9c42-4a922ff92a33
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+	measure '% Of Year' = ```
+			
+			VAR Sales = [Sales Amount]
+			VAR YearSales = CALCULATE(
+			                    [Sales Amount],
+			                    REMOVEFILTERS('Date'[Month],'Date'[Month Number])
+			                )
+			RETURN
+			DIVIDE(Sales,YearSales)
+			
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: 0445b5d0-9208-45a0-af0d-bf6cb3aad1a8
+
+	measure MoM = ```
+			
+			VAR Sales = [Sales Amount]
+			VAR PreviousSales = 
+			    CALCULATE(
+			        [Sales Amount],
+			        DATEADD('Date'[Date], -1, MONTH)
+			    )
+			VAR Result = 
+			    IF(
+			        NOT ISBLANK(Sales) && NOT ISBLANK(PreviousSales),
+			        DIVIDE(Sales - PreviousSales, PreviousSales)
+			    )
+			RETURN
+			    Result
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: 3df9ab0c-861c-43ac-9fd7-3018fbbaca20
+
+	measure 'MoM Pill' = ```
+			IF(
+			    ISINSCOPE('Date'[Month Number]),
+			    ValuePill([MoM],"#D8FFC5","#4ADD82","#FFE7F0","#FA699E"),
+			    BLANK()
+			)
+			   
+			```
+		lineageTag: db4cbd38-8ebe-4dc2-a454-c762d152e14b
+		dataCategory: ImageUrl
+
+	column Column
+		isHidden
+		formatString: 0
+		lineageTag: 19c4c5cf-e22c-4284-8580-51c05b39334d
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MeasureFolder = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = c4ecc996727c4ac8bc70c7677c102a4a
+

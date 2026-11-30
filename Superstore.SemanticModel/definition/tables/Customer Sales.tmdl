@@ -1,0 +1,49 @@
+table 'Customer Sales'
+	lineageTag: 55b02406-6f13-4f00-80cf-5ea3c114bf01
+
+	column 'Customer Sales'
+		lineageTag: c1790e12-b8fe-49b1-9858-fbc0eb9829ac
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Kolejność Customer Sales'
+
+		relatedColumnDetails
+			groupByColumn: 'Pola: Customer Sales'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pola: Customer Sales'
+		isHidden
+		lineageTag: 713e0c14-ce6b-4ead-8de8-2c5c3fcc7647
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Kolejność Customer Sales'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kolejność Customer Sales'
+		isHidden
+		formatString: 0
+		lineageTag: 3e3eeee7-f1cf-4508-b2a7-2542ad4c15a7
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Customer Sales' = calculated
+		mode: import
+		source =
+				{
+				    ("Sales Amount", NAMEOF('MeasureFolder'[Sales Amount]), 0),
+				    ("Average Order Value", NAMEOF('MeasureFolder'[Average Order Value]), 1),
+				    ("Total Transactions", NAMEOF('MeasureFolder'[Total Transactions]), 2)
+				}
+
+	annotation PBI_Id = ae012d08c13640ffb2eae47433a290ec
+

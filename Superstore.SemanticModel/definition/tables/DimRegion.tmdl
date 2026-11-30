@@ -3,10 +3,13 @@ table DimRegion
 
 	column RegionID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 2120c3c2-bd49-4f4c-903e-0d46d03756f5
 		summarizeBy: none
 		sourceColumn: RegionID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 

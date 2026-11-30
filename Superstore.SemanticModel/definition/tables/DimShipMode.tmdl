@@ -3,10 +3,13 @@ table DimShipMode
 
 	column ShipModeID
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 7abf485b-4dc2-43b9-9895-79aa3fe7c770
 		summarizeBy: none
 		sourceColumn: ShipModeID
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
