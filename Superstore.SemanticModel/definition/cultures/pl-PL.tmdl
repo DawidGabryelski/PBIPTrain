@@ -5,6 +5,111 @@ cultureInfo pl-PL
 			  "Version": "4.1.0",
 			  "Language": "en-US",
 			  "Entities": {
+<<<<<<< HEAD
+=======
+			    "measure_folder.sales_amount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasureFolder",
+			          "ConceptualProperty": "Sales Amount"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sales amount": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sale amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "sale quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "sale volume": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "sale expanse": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "sale extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "sale sum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale total": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+>>>>>>> origin/main
 			    "dim_ship_mode": {
 			      "Definition": {
 			        "Binding": {
@@ -1157,6 +1262,19 @@ cultureInfo pl-PL
 			            },
 			            "Weight": 0.714
 			          }
+<<<<<<< HEAD
+=======
+			        },
+			        {
+			          "Customer Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+>>>>>>> origin/main
 			        }
 			      ]
 			    },
@@ -2124,6 +2242,19 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
+=======
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+>>>>>>> origin/main
 			          "class": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -2162,6 +2293,7 @@ cultureInfo pl-PL
 			            },
 			            "Weight": 0.714
 			          }
+<<<<<<< HEAD
 			        },
 			        {
 			          "Product Category": {
@@ -2172,6 +2304,8 @@ cultureInfo pl-PL
 			            },
 			            "Weight": 0.9
 			          }
+=======
+>>>>>>> origin/main
 			        }
 			      ]
 			    },
@@ -2426,6 +2560,7 @@ cultureInfo pl-PL
 			      ],
 			      "NameType": "Name"
 			    },
+<<<<<<< HEAD
 			    "dim_product.product_sale": {
 			      "Definition": {
 			        "Binding": {
@@ -3152,6 +3287,8 @@ cultureInfo pl-PL
 			      ],
 			      "NameType": "Name"
 			    },
+=======
+>>>>>>> origin/main
 			    "fact_sale": {
 			      "Definition": {
 			        "Binding": {
@@ -3465,6 +3602,19 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
+=======
+			          "measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+>>>>>>> origin/main
 			          "size": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -5843,6 +5993,7 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "date.entity___ShowValueForDates_FormatString": {
 			      "Definition": {
 			        "Binding": {
@@ -5862,6 +6013,8 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+=======
+>>>>>>> origin/main
 			    "date.calendar": {
 			      "Definition": {
 			        "Binding": {
@@ -6290,6 +6443,7 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "measure_folder.sales_amount": {
 			      "Definition": {
 			        "Binding": {
@@ -6402,6 +6556,8 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+=======
+>>>>>>> origin/main
 			    "measure_folder.total_quantity": {
 			      "Definition": {
 			        "Binding": {
@@ -6842,38 +6998,683 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "measure_folder.sales_PY": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "MeasureFolder",
 			          "ConceptualProperty": "Sales PY"
+=======
+			    "measure_folder.average_order_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasureFolder",
+			          "ConceptualProperty": "Average Order Value"
+>>>>>>> origin/main
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
+<<<<<<< HEAD
 			          "sales PY": {
+=======
+			          "average order value": {
+>>>>>>> origin/main
 			            "State": "Generated"
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "PY": {
+=======
+			          "value": {
+>>>>>>> origin/main
 			            "State": "Generated",
 			            "Weight": 0.97
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "sale py": {
+=======
+			          "order value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "average order assessment": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
+<<<<<<< HEAD
 			            "Weight": 0.582
 			          }
 			        },
 			        {
 			          "Sales Previus Year": {
+=======
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "order assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "average order worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average order price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average order cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average order charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average order rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "order worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "order price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "customer_sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Customer Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "client sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "consumer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "user sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "buyer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "patron sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "purchaser sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "shopper sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "customer auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "customer transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "customer deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "customer_sale.customer_sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Customer Sales",
+			          "ConceptualProperty": "Customer Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customer sale name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "client sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "consumer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "user sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "buyer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "patron sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "purchaser sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "shopper sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "customer auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "customer transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "customer deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "customer_sale.pola_customer_sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Customer Sales",
+			          "ConceptualProperty": "Pola: Customer Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pola: customer sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pola: client sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pola: consumer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pola: user sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pola: buyer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pola: patron sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pola: purchaser sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pola: shopper sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pola: customer auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: customer transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "pola: customer deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "customer_sale.kolejność_customer_sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Customer Sales",
+			          "ConceptualProperty": "Kolejność Customer Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kolejność customer sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kolejność client sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "kolejność consumer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "kolejność user sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "kolejność buyer sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "kolejność patron sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "kolejność purchaser sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "kolejność shopper sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "kolejność customer auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność customer transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "kolejność customer deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "measure_folder.of_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasureFolder",
+			          "ConceptualProperty": "% Of Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% of year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage of year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "pct of year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "% of yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "% Of Quarter": {
+>>>>>>> origin/main
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -6884,6 +7685,7 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "measure_folder.entity__sales_amount_FormatString": {
 			      "Definition": {
 			        "Binding": {
@@ -7102,22 +7904,45 @@ cultureInfo pl-PL
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Time Operations"
+=======
+			    "measure_folder.mo_M": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasureFolder",
+			          "ConceptualProperty": "MoM"
+>>>>>>> origin/main
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
+<<<<<<< HEAD
 			          "time operation": {
+=======
+			          "mo M": {
+>>>>>>> origin/main
 			            "State": "Generated"
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "operation": {
+=======
+			          "MoM": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "M": {
+>>>>>>> origin/main
 			            "State": "Generated",
 			            "Weight": 0.97
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "duration operation": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -7189,6 +8014,9 @@ cultureInfo pl-PL
 			        },
 			        {
 			          "procedure": {
+=======
+			          "ma": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7198,7 +8026,11 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "setup": {
+=======
+			          "mommy": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7208,7 +8040,129 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "time process": {
+=======
+			          "mamma": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mama": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mammy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "momma": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mother": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mummy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "sales_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sales Values"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sales value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale value": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sale assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sale worth": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7216,6 +8170,7 @@ cultureInfo pl-PL
 			            },
 			            "Weight": 0.485
 			          }
+<<<<<<< HEAD
 			        }
 			      ]
 			    },
@@ -7336,6 +8291,11 @@ cultureInfo pl-PL
 			        },
 			        {
 			          "time process": {
+=======
+			        },
+			        {
+			          "sale price": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7343,10 +8303,195 @@ cultureInfo pl-PL
 			            },
 			            "Weight": 0.485
 			          }
+<<<<<<< HEAD
+=======
+			        },
+			        {
+			          "sale cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "sales_value.sales_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sales Values",
+			          "ConceptualProperty": "Sales Values"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sales value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale value": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "sales value name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale value name": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sale assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sale worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sale rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+>>>>>>> origin/main
 			        }
 			      ],
 			      "NameType": "Name"
 			    },
+<<<<<<< HEAD
 			    "time_operation.liczba_porządkowa": {
 			      "Definition": {
 			        "Binding": {
@@ -7404,6 +8549,13 @@ cultureInfo pl-PL
 			        "Binding": {
 			          "ConceptualEntity": "MeasureFolder",
 			          "ConceptualProperty": "_YoY% FormatString"
+=======
+			    "sales_value.pola_sales_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sales Values",
+			          "ConceptualProperty": "Pola: Sales Values"
+>>>>>>> origin/main
 			        }
 			      },
 			      "State": "Generated",
@@ -7412,11 +8564,16 @@ cultureInfo pl-PL
 			      },
 			      "Terms": [
 			        {
+<<<<<<< HEAD
 			          "_YoY% FormatString": {
+=======
+			          "pola: sales value": {
+>>>>>>> origin/main
 			            "State": "Generated"
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "_yoy percentage formatstring": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -7428,21 +8585,123 @@ cultureInfo pl-PL
 			        },
 			        {
 			          "_yoy pct formatstring": {
+=======
+			          "pola: sale value": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "pola: sale assessment": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
+<<<<<<< HEAD
 			            "Weight": 0.599
+=======
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "pola: sale worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: sale price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: sale cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: sale charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: sale rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "pola: sale importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "pola: sale significance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "pola: sale usefulness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+>>>>>>> origin/main
 			          }
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "measure_folder.entity__line_color_FormatString": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "MeasureFolder",
 			          "ConceptualProperty": "_Line Color FormatString"
+=======
+			    "sales_value.kolejność_sales_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Sales Values",
+			          "ConceptualProperty": "Kolejność Sales Values"
+>>>>>>> origin/main
 			        }
 			      },
 			      "State": "Generated",
@@ -7451,6 +8710,7 @@ cultureInfo pl-PL
 			      },
 			      "Terms": [
 			        {
+<<<<<<< HEAD
 			          "_line color FormatString": {
 			            "State": "Generated"
 			          }
@@ -7461,23 +8721,145 @@ cultureInfo pl-PL
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Displayed Measure"
+=======
+			          "kolejność sales value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kolejność sale value": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "kolejność sale assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "kolejność sale worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność sale price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność sale cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność sale charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność sale rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "kolejność sale importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "kolejność sale significance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "kolejność sale usefulness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "customer_sale.MoM_pill": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasureFolder",
+			          "ConceptualProperty": "MoM Pill"
+>>>>>>> origin/main
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
+<<<<<<< HEAD
 			          "displayed measure": {
+=======
+			          "MoM pill": {
+>>>>>>> origin/main
 			            "State": "Generated"
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "measure": {
+=======
+			          "pill": {
+>>>>>>> origin/main
 			            "State": "Generated",
 			            "Weight": 0.97
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "displayed degree": {
+=======
+			          "mom medication": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7487,6 +8869,7 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "displayed quantity": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -7518,6 +8901,9 @@ cultureInfo pl-PL
 			        },
 			        {
 			          "degree": {
+=======
+			          "medication": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7527,6 +8913,7 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "quota": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -7548,6 +8935,9 @@ cultureInfo pl-PL
 			        },
 			        {
 			          "displayed amount": {
+=======
+			          "mom capsule": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7557,7 +8947,11 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "displayed portion": {
+=======
+			          "mom tablet": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -7567,12 +8961,17 @@ cultureInfo pl-PL
 			          }
 			        },
 			        {
+<<<<<<< HEAD
 			          "displayed ration": {
+=======
+			          "capsule": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
+<<<<<<< HEAD
 			            "Weight": 0.485
 			          }
 			        }
@@ -7605,11 +9004,19 @@ cultureInfo pl-PL
 			        },
 			        {
 			          "displayed degree": {
+=======
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "tablet": {
+>>>>>>> origin/main
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
+<<<<<<< HEAD
 			            "Weight": 0.5
 			          }
 			        },
@@ -7900,12 +9307,26 @@ cultureInfo pl-PL
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.492
+=======
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "Month Over Month": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+>>>>>>> origin/main
 			          }
 			        }
 			      ]
 			    }
 			  },
 			  "Relationships": {
+<<<<<<< HEAD
 			    "dim_product_category_hierarchia_category_has_dim_product_category_hierarchia_subcategory": {
 			      "Binding": {
 			        "ConceptualEntity": "DimProduct"
@@ -8070,6 +9491,43 @@ cultureInfo pl-PL
 			          "ID": "category_hierarchias_have_categories"
 			        }
 			      ]
+=======
+			    "time_inteligence_calendar_has_month": {
+			      "Binding": {
+			        "ConceptualEntity": "TimeInteligence"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_inteligence.calendar": {
+			          "Target": {
+			            "Entity": "time_inteligence.calendar"
+			          }
+			        },
+			        "time_inteligence.calendar.month": {
+			          "Target": {
+			            "Entity": "time_inteligence.calendar.month"
+			          }
+			        }
+			      }
+			    },
+			    "time_inteligence_calendar_has_year": {
+			      "Binding": {
+			        "ConceptualEntity": "TimeInteligence"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_inteligence.calendar": {
+			          "Target": {
+			            "Entity": "time_inteligence.calendar"
+			          }
+			        },
+			        "time_inteligence.calendar.year": {
+			          "Target": {
+			            "Entity": "time_inteligence.calendar.year"
+			          }
+			        }
+			      }
+>>>>>>> origin/main
 			    },
 			    "fact_sale_has_date": {
 			      "Binding": {
@@ -8393,6 +9851,7 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "displayed_measure_has_displayed_measure": {
 			      "Binding": {
 			        "ConceptualEntity": "Displayed Measure"
@@ -8473,6 +9932,9 @@ cultureInfo pl-PL
 			      ]
 			    },
 			    "fact_sale_has_measure_folder_YoY": {
+=======
+			    "fact_sale_has_customer_sale_MoM_pill": {
+>>>>>>> origin/main
 			      "Binding": {
 			        "ConceptualEntity": "FactSales"
 			      },
@@ -8483,9 +9945,15 @@ cultureInfo pl-PL
 			            "Entity": "fact_sale"
 			          }
 			        },
+<<<<<<< HEAD
 			        "measure_folder.YoY": {
 			          "Target": {
 			            "Entity": "measure_folder.YoY"
+=======
+			        "customer_sale.MoM_pill": {
+			          "Target": {
+			            "Entity": "customer_sale.MoM_pill"
+>>>>>>> origin/main
 			          }
 			        }
 			      },
@@ -8496,11 +9964,16 @@ cultureInfo pl-PL
 			              "Role": "fact_sale"
 			            },
 			            "Object": {
+<<<<<<< HEAD
 			              "Role": "measure_folder.YoY"
+=======
+			              "Role": "customer_sale.MoM_pill"
+>>>>>>> origin/main
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
+<<<<<<< HEAD
 			          "ID": "fact_sales_have_YoY"
 			        }
 			      ]
@@ -8585,6 +10058,13 @@ cultureInfo pl-PL
 			      ]
 			    },
 			    "fact_sale_has_measure_folder_sales_PY": {
+=======
+			          "ID": "fact_sales_have_MoM_pill"
+			        }
+			      ]
+			    },
+			    "fact_sale_has_measure_folder_MoM_otoczka": {
+>>>>>>> origin/main
 			      "Binding": {
 			        "ConceptualEntity": "FactSales"
 			      },
@@ -8595,9 +10075,15 @@ cultureInfo pl-PL
 			            "Entity": "fact_sale"
 			          }
 			        },
+<<<<<<< HEAD
 			        "measure_folder.sales_PY": {
 			          "Target": {
 			            "Entity": "measure_folder.sales_PY"
+=======
+			        "measure_folder.MoM_otoczka": {
+			          "Target": {
+			            "Entity": "measure_folder.MoM_otoczka"
+>>>>>>> origin/main
 			          }
 			        }
 			      },
@@ -8608,12 +10094,277 @@ cultureInfo pl-PL
 			              "Role": "fact_sale"
 			            },
 			            "Object": {
+<<<<<<< HEAD
 			              "Role": "measure_folder.sales_PY"
+=======
+			              "Role": "measure_folder.MoM_otoczka"
+>>>>>>> origin/main
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
+<<<<<<< HEAD
 			          "ID": "fact_sales_have_sales_PY"
+=======
+			          "ID": "fact_sales_have_MoM_otoczka"
+			        }
+			      ]
+			    },
+			    "fact_sale_has_measure_folder_MoM_fill_colors": {
+			      "Binding": {
+			        "ConceptualEntity": "FactSales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_sale": {
+			          "Target": {
+			            "Entity": "fact_sale"
+			          }
+			        },
+			        "measure_folder.MoM_fill_colors": {
+			          "Target": {
+			            "Entity": "measure_folder.MoM_fill_colors"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_sale"
+			            },
+			            "Object": {
+			              "Role": "measure_folder.MoM_fill_colors"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_sales_have_MoM_fill_colors"
+			        }
+			      ]
+			    },
+			    "fact_sale_has_measure_folder_MoM_colors": {
+			      "Binding": {
+			        "ConceptualEntity": "FactSales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_sale": {
+			          "Target": {
+			            "Entity": "fact_sale"
+			          }
+			        },
+			        "measure_folder.MoM_colors": {
+			          "Target": {
+			            "Entity": "measure_folder.MoM_colors"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_sale"
+			            },
+			            "Object": {
+			              "Role": "measure_folder.MoM_colors"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_sales_have_MoM_colors"
+			        }
+			      ]
+			    },
+			    "sales_value_has_sales_value": {
+			      "Binding": {
+			        "ConceptualEntity": "Sales Values"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "sales_value": {
+			          "Target": {
+			            "Entity": "sales_value"
+			          }
+			        },
+			        "sales_value.sales_value": {
+			          "Target": {
+			            "Entity": "sales_value.sales_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "sales_value"
+			            },
+			            "Object": {
+			              "Role": "sales_value.sales_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sales_values_have_sales_values"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "sales_value"
+			            },
+			            "Name": {
+			              "Role": "sales_value.sales_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "sales_values_are_names_IDs_of_sales_values"
+			        }
+			      ]
+			    },
+			    "fact_sale_has_measure_folder_mo_M": {
+			      "Binding": {
+			        "ConceptualEntity": "FactSales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_sale": {
+			          "Target": {
+			            "Entity": "fact_sale"
+			          }
+			        },
+			        "measure_folder.mo_M": {
+			          "Target": {
+			            "Entity": "measure_folder.mo_M"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_sale"
+			            },
+			            "Object": {
+			              "Role": "measure_folder.mo_M"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_sales_have_mo_M"
+			        }
+			      ]
+			    },
+			    "fact_sale_has_measure_folder_of_year": {
+			      "Binding": {
+			        "ConceptualEntity": "FactSales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_sale": {
+			          "Target": {
+			            "Entity": "fact_sale"
+			          }
+			        },
+			        "measure_folder.of_year": {
+			          "Target": {
+			            "Entity": "measure_folder.of_year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_sale"
+			            },
+			            "Object": {
+			              "Role": "measure_folder.of_year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_sales_have__of_year"
+			        }
+			      ]
+			    },
+			    "customer_sale_has_customer_sale": {
+			      "Binding": {
+			        "ConceptualEntity": "Customer Sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "customer_sale": {
+			          "Target": {
+			            "Entity": "customer_sale"
+			          }
+			        },
+			        "customer_sale.customer_sale": {
+			          "Target": {
+			            "Entity": "customer_sale.customer_sale"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "customer_sale"
+			            },
+			            "Object": {
+			              "Role": "customer_sale.customer_sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "customer_sales_have_customer_sales"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "customer_sale"
+			            },
+			            "Name": {
+			              "Role": "customer_sale.customer_sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "customer_sales_are_names_IDs_of_customer_sales"
+			        }
+			      ]
+			    },
+			    "fact_sale_has_measure_folder_average_order_value": {
+			      "Binding": {
+			        "ConceptualEntity": "FactSales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_sale": {
+			          "Target": {
+			            "Entity": "fact_sale"
+			          }
+			        },
+			        "measure_folder.average_order_value": {
+			          "Target": {
+			            "Entity": "measure_folder.average_order_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_sale"
+			            },
+			            "Object": {
+			              "Role": "measure_folder.average_order_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_sales_have_average_order_value"
+>>>>>>> origin/main
 			        }
 			      ]
 			    },
@@ -8749,6 +10500,7 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "fact_sale_has_measure_folder_sales_amount": {
 			      "Binding": {
 			        "ConceptualEntity": "FactSales"
@@ -8782,6 +10534,8 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+=======
+>>>>>>> origin/main
 			    "date_has_calendar": {
 			      "Binding": {
 			        "ConceptualEntity": "Date"
@@ -9244,6 +10998,7 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "dim_product_has_category_hierarchia": {
 			      "Binding": {
 			        "ConceptualEntity": "DimProduct"
@@ -9463,6 +11218,8 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+=======
+>>>>>>> origin/main
 			    "dim_product_has_product_name": {
 			      "Binding": {
 			        "ConceptualEntity": "DimProduct"
@@ -9505,7 +11262,11 @@ cultureInfo pl-PL
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
+<<<<<<< HEAD
 			          "ID": "product_names_are_names_IDs_of_dim_products1"
+=======
+			          "ID": "product_names_are_names_IDs_of_dim_products"
+>>>>>>> origin/main
 			        }
 			      ]
 			    },
@@ -9819,6 +11580,42 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
+=======
+			    "fact_sale_has_measure_folder_sales_amount": {
+			      "Binding": {
+			        "ConceptualEntity": "FactSales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_sale": {
+			          "Target": {
+			            "Entity": "fact_sale"
+			          }
+			        },
+			        "measure_folder.sales_amount": {
+			          "Target": {
+			            "Entity": "measure_folder.sales_amount"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_sale"
+			            },
+			            "Object": {
+			              "Role": "measure_folder.sales_amount"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_sales_have_sales_amount"
+			        }
+			      ]
+			    },
+>>>>>>> origin/main
 			    "fact_sale_in_dim_region": {
 			      "Binding": {
 			        "ConceptualEntity": "FactSales"
@@ -10160,6 +11957,7 @@ cultureInfo pl-PL
 			        }
 			      ]
 			    },
+<<<<<<< HEAD
 			    "dim_product_is_named_category_hierarchia_product_name": {
 			      "Binding": {
 			        "ConceptualEntity": "DimProduct"
@@ -10295,6 +12093,8 @@ cultureInfo pl-PL
 			        }
 			      }
 			    },
+=======
+>>>>>>> origin/main
 			    "time_inteligence_calendar_has_date": {
 			      "Binding": {
 			        "ConceptualEntity": "TimeInteligence"

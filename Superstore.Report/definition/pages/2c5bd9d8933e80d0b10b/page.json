@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "2c5bd9d8933e80d0b10b",
-  "displayName": "Strona 1",
+  "displayName": "Customers",
   "displayOption": "FitToPage",
   "height": 1080,
   "width": 1920,
@@ -15,6 +15,21 @@
                 "Value": "0D"
               }
             }
+<<<<<<< HEAD
+=======
+          },
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 2,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+>>>>>>> origin/main
           }
         }
       }
@@ -22,6 +37,7 @@
   },
   "visualInteractions": [
     {
+<<<<<<< HEAD
       "source": "1e757198d004ea652050",
       "target": "188e269134ad15e77050",
       "type": "NoFilter"
@@ -84,6 +100,40 @@
     {
       "source": "aafbaa87c635c7c8e305",
       "target": "a514e457879ed30c2201",
+=======
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "1b888080768b5569a4cd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "c3ff4e90c8067dcd67c8",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "6571694ad207450bed01",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "b7f508805bcc086516ac",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b7f508805bcc086516ac",
+      "target": "c3ff4e90c8067dcd67c8",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b7f508805bcc086516ac",
+      "target": "1b888080768b5569a4cd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b7f508805bcc086516ac",
+      "target": "6571694ad207450bed01",
+>>>>>>> origin/main
       "type": "NoFilter"
     }
   ]

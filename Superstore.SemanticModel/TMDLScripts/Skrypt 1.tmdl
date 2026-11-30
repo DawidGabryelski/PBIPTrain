@@ -3,6 +3,7 @@ createOrReplace
 	ref table MeasureFolder
 
 		measure 'Sales Amount' = SUM(FactSales[Sales])
+<<<<<<< HEAD
 			formatString:"$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\ 
 			lineageTag: 9041bfe9-db86-48d2-86bd-2373306d7fc2
 
@@ -28,4 +29,10 @@ createOrReplace
 			formatString: 0
 			lineageTag: 09ed7d01-adc4-4bc0-9652-696c1d9db75b
 
+=======
+			formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
+			lineageTag: 4c110ea5-5050-413a-be29-82c56573f7d5
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+>>>>>>> origin/main
 

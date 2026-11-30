@@ -1,5 +1,6 @@
 createOrReplace
 
+<<<<<<< HEAD
 	table 'Time Operations'
 		lineageTag: 8687319f-3003-40ee-a6d0-f6c202581a61
 
@@ -34,4 +35,13 @@ createOrReplace
 			sourceColumn: Ordinal
 
 			annotation SummarizationSetBy = Automatic
+=======
+	ref table MeasureFolder
+
+		measure 'Average Order Value' = DIVIDE([Sales Amount],[Total Transactions])
+			formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
+			lineageTag: 73c022c7-a42d-477e-9c42-4a922ff92a33
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+>>>>>>> origin/main
 
