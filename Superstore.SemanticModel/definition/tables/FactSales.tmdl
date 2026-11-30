@@ -41,8 +41,11 @@ table FactSales
 		summarizeBy: none
 		sourceColumn: Quantity
 
+<<<<<<< HEAD
+=======
 		changedProperty = IsHidden
 
+>>>>>>> origin/main
 		annotation SummarizationSetBy = User
 
 	column Discount

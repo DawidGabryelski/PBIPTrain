@@ -4,7 +4,11 @@
     {
       "ordinal": 0,
       "scrollPosition": {
+<<<<<<< HEAD
+        "x": 236.75740839136762,
+=======
         "x": 1383.199951171875,
+>>>>>>> origin/main
         "y": 0
       },
       "nodes": [
@@ -19,12 +23,12 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 1
         },
         {
           "location": {
-            "x": 1600.4667054308964,
-            "y": 113.61284113424676
+            "x": 1088.0219660950736,
+            "y": 806.80359318154194
           },
           "nodeIndex": "DimDate",
           "nodeLineageTag": "fc2e116f-518c-4207-9c66-52861ac80bd0",
@@ -32,7 +36,7 @@
             "height": 104,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 2
         },
         {
           "location": {
@@ -45,7 +49,7 @@
             "height": 176,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 3
         },
         {
           "location": {
@@ -58,7 +62,7 @@
             "height": 176,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 4
         },
         {
           "location": {
@@ -71,7 +75,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 5
         },
         {
           "location": {
@@ -84,7 +88,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 6
         },
         {
           "location": {
@@ -97,7 +101,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 7
         },
         {
           "location": {
@@ -110,12 +114,12 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 8
         },
         {
           "location": {
-            "x": 1253.4667054308964,
-            "y": 196.61284113424676
+            "x": 1046.8998337606422,
+            "y": 198.59906105415305
           },
           "nodeIndex": "Date",
           "nodeLineageTag": "9426bc47-beff-4102-b6d8-ee6e2fc81ab7",
@@ -123,17 +127,56 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 9
         },
         {
           "location": {
-            "x": 1595.4667054308964,
-            "y": 239.61284113424676
+            "x": 1698.7501412660233,
+            "y": 779.86465934875764
           },
           "nodeIndex": "TimeInteligence",
           "nodeLineageTag": "2aebb583-49aa-4426-a91d-9ff74fe0b2f6",
           "size": {
             "height": 300,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 795.2800108440299,
+            "y": 813.98868006960106
+          },
+          "nodeIndex": "MeasureFolder",
+          "nodeLineageTag": "0fd8c536-63d6-4ea3-b2aa-72e6ed70baa1",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 11
+        },
+        {
+          "location": {
+            "x": 1340.856605133949,
+            "y": 214.91666120787306
+          },
+          "nodeIndex": "Time Operations",
+          "nodeLineageTag": "8687319f-3003-40ee-a6d0-f6c202581a61",
+          "size": {
+            "height": 251.14563503418998,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2166.7501412660231,
+            "y": 488.93232967437882
+          },
+          "nodeIndex": "Displayed Measure",
+          "nodeLineageTag": "09aaacac-668c-4091-bd05-7b66f1feab0e",
+          "size": {
+            "height": 152,
             "width": 234
           },
           "zIndex": 0
@@ -178,7 +221,7 @@
         }
       ],
       "name": "Wszystkie tabele",
-      "zoomValue": 100,
+      "zoomValue": 50.346892102823141,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,

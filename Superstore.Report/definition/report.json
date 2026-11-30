@@ -11,7 +11,11 @@
       "type": "SharedResources"
     },
     "customTheme": {
+<<<<<<< HEAD
+      "name": "Custom7122501374745989.json",
+=======
       "name": "Custom2877970916839162.json",
+>>>>>>> origin/main
       "reportVersionAtImport": {
         "visual": "2.14.0",
         "report": "3.4.0",
@@ -65,8 +69,13 @@
       "type": "RegisteredResources",
       "items": [
         {
+<<<<<<< HEAD
+          "name": "Custom7122501374745989.json",
+          "path": "Custom7122501374745989.json",
+=======
           "name": "Custom2877970916839162.json",
           "path": "Custom2877970916839162.json",
+>>>>>>> origin/main
           "type": "CustomTheme"
         }
       ]

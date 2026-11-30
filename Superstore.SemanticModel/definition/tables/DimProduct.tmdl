@@ -37,6 +37,78 @@ table DimProduct
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'Product Sales' = [Sales Amount]
+		formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
+		lineageTag: 41a01a8f-9406-4d48-8cd0-65d602c95ff5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+	column 'Running Sales' = ```
+			
+			VAR CurrentSales = DimProduct[Product Sales]
+			VAR BetterProduct = 
+			    FILTER(
+			        'DimProduct',
+			        DimProduct[Product Sales] >= CurrentSales
+			    )
+			VAR Result = 
+			    SUMX(
+			        BetterProduct,
+			        DimProduct[Product Sales])
+			RETURN Result
+			```
+		formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
+		lineageTag: c3cb62af-9023-4242-bf9d-6ac975f4e54a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
+
+	column 'Running Pct' =
+			
+			VAR AllSales = SUM(DimProduct[Product Sales])
+			VAR Result = DIVIDE(DimProduct[Running Sales], AllSales)
+			RETURN
+			Result
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 35422269-103d-4783-9ee3-5cfedbea6b62
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ABC Classification' = ```
+			
+			    SWITCH(
+			        TRUE(),
+			        DimProduct[Running Pct] <= 0.8, "A",
+			        DimProduct[Running Pct] <= 0.95, "B",
+			        "C"
+			        )
+			```
+		lineageTag: ff42ea60-fedc-4cbb-bd77-36af8f06272e
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Category Hierarchia'
+		lineageTag: 22c16652-9330-487c-a3fd-7aac89e79423
+
+		level Category
+			lineageTag: 5cd54943-72d3-473a-907f-1e8c5651119e
+			column: Category
+
+		level Sub-Category
+			lineageTag: 40872c3a-da0a-4fe6-be48-5700e1e1d183
+			column: Sub-Category
+
+		level 'Product Name'
+			lineageTag: e713b0db-3804-4dc0-8983-8f4aca0f4b95
+			column: 'Product Name'
+
 	partition DimProduct = m
 		mode: import
 		queryGroup: Dimensions

@@ -15,6 +15,8 @@
                 "Value": "0D"
               }
             }
+<<<<<<< HEAD
+=======
           },
           "color": {
             "solid": {
@@ -27,6 +29,7 @@
                 }
               }
             }
+>>>>>>> origin/main
           }
         }
       }
@@ -34,6 +37,70 @@
   },
   "visualInteractions": [
     {
+<<<<<<< HEAD
+      "source": "1e757198d004ea652050",
+      "target": "188e269134ad15e77050",
+      "type": "NoFilter"
+    },
+    {
+      "source": "da78e34304e36cbe3d9a",
+      "target": "188e269134ad15e77050",
+      "type": "NoFilter"
+    },
+    {
+      "source": "da78e34304e36cbe3d9a",
+      "target": "a514e457879ed30c2201",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1e757198d004ea652050",
+      "target": "a514e457879ed30c2201",
+      "type": "NoFilter"
+    },
+    {
+      "source": "da78e34304e36cbe3d9a",
+      "target": "d56cbd5027a13048b8e0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "1e757198d004ea652050",
+      "target": "d56cbd5027a13048b8e0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "4aa0a14454764fa0f4aa",
+      "target": "d56cbd5027a13048b8e0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "4aa0a14454764fa0f4aa",
+      "target": "a514e457879ed30c2201",
+      "type": "NoFilter"
+    },
+    {
+      "source": "4aa0a14454764fa0f4aa",
+      "target": "78a58ab057ebc790a204",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1e757198d004ea652050",
+      "target": "aafbaa87c635c7c8e305",
+      "type": "NoFilter"
+    },
+    {
+      "source": "da78e34304e36cbe3d9a",
+      "target": "aafbaa87c635c7c8e305",
+      "type": "NoFilter"
+    },
+    {
+      "source": "aafbaa87c635c7c8e305",
+      "target": "1e757198d004ea652050",
+      "type": "NoFilter"
+    },
+    {
+      "source": "aafbaa87c635c7c8e305",
+      "target": "a514e457879ed30c2201",
+=======
       "source": "6900bb3e815a2ec7b37a",
       "target": "1b888080768b5569a4cd",
       "type": "NoFilter"
@@ -66,6 +133,7 @@
     {
       "source": "b7f508805bcc086516ac",
       "target": "6571694ad207450bed01",
+>>>>>>> origin/main
       "type": "NoFilter"
     }
   ]

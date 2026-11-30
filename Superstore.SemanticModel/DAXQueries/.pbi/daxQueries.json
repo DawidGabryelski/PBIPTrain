@@ -1,7 +1,14 @@
 {
   "version": "1.0.0",
   "tabOrder": [
+<<<<<<< HEAD
+    "Zapytanie 1",
+    "Zapytanie 2"
+  ],
+  "defaultTab": "Zapytanie 2"
+=======
     "Zapytanie 1"
   ],
   "defaultTab": "Zapytanie 1"
+>>>>>>> origin/main
 }

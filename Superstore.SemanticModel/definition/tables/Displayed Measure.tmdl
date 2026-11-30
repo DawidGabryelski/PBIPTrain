@@ -1,0 +1,50 @@
+table 'Displayed Measure'
+	lineageTag: 09aaacac-668c-4091-bd05-7b66f1feab0e
+
+	column 'Displayed Measure'
+		lineageTag: 702fd4a7-6452-4684-ae5b-7bc516b439c7
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Kolejność Displayed Measure'
+
+		relatedColumnDetails
+			groupByColumn: 'Pola: Displayed Measure'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pola: Displayed Measure'
+		isHidden
+		lineageTag: 332ed264-fd56-452c-93be-20c2050b1e8c
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Kolejność Displayed Measure'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kolejność Displayed Measure'
+		isHidden
+		formatString: 0
+		lineageTag: 8e4de981-0fdf-4d9e-9649-c8fdc624acdd
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Displayed Measure' = calculated
+		mode: import
+		source =
+				{
+				    ("Total Profit", NAMEOF('MeasureFolder'[Total Profit]), 1),
+				    ("Total Quantity", NAMEOF('MeasureFolder'[Total Quantity]), 2),
+				    ("Total Transactions", NAMEOF('MeasureFolder'[Total Transactions]), 3),
+				    ("Sales Amount", NAMEOF('MeasureFolder'[Sales Amount]), 4)
+				}
+
+	annotation PBI_Id = 01541a7166194527ab08c5fa1e6f3e2e
+

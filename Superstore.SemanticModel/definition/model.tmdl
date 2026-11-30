@@ -1,6 +1,7 @@
 model Model
 	culture: pl-PL
 	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
 	sourceQueryCulture: pl-PL
 	valueFilterBehavior: independent
 	dataAccessOptions
@@ -57,7 +58,11 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_QueryOrder = ["Sample - Superstore","DimShipMode","DimCustomer","DimSegment","DimLocation","DimRegion","DimProduct","FactSales","DimDate"]
 
+<<<<<<< HEAD
+annotation PBI_ProTooling = ["DevMode","TMDLView_Desktop","DaxQueryView_Desktop","CalcGroup"]
+=======
 annotation PBI_ProTooling = ["DevMode","TMDLView_Desktop","DaxQueryView_Desktop"]
+>>>>>>> origin/main
 
 ref table DimShipMode
 ref table DimCustomer
@@ -70,8 +75,13 @@ ref table DimDate
 ref table TimeInteligence
 ref table Date
 ref table MeasureFolder
+<<<<<<< HEAD
+ref table 'Time Operations'
+ref table 'Displayed Measure'
+=======
 ref table 'Customer Sales'
 ref table 'Sales Values'
+>>>>>>> origin/main
 
 ref cultureInfo pl-PL
 
