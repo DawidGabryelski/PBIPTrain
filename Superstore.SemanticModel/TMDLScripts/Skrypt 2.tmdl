@@ -1,41 +1,5 @@
 createOrReplace
 
-<<<<<<< HEAD
-	table 'Time Operations'
-		lineageTag: 8687319f-3003-40ee-a6d0-f6c202581a61
-
-		calculationGroup
-
-			calculationItem CurrentState = SELECTEDMEASURE()
-
-			calculationItem YearOverYear% =
-					
-					VAR cur = SELECTEDMEASURE()
-					VAR py = CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR('Date'[Date]))
-					RETURN DIVIDE(cur - py, py)
-
-				formatStringDefinition = "0.0%"
-
-			calculationItem PreviousYear = CALCULATE(SELECTEDMEASURE(), SAMEPERIODLASTYEAR('Date'[Date]))
-
-		column 'Time Operations'
-			dataType: string
-			lineageTag: 373babe2-79de-4da4-93f6-18a2af9dd389
-			summarizeBy: none
-			sourceColumn: Name
-			sortByColumn: 'Liczba porządkowa'
-
-			annotation SummarizationSetBy = Automatic
-
-		column 'Liczba porządkowa'
-			dataType: int64
-			formatString: 0
-			lineageTag: d16f94d2-f9da-4b8c-9076-eed5f118fe81
-			summarizeBy: sum
-			sourceColumn: Ordinal
-
-			annotation SummarizationSetBy = Automatic
-=======
 	ref table MeasureFolder
 
 		measure 'Average Order Value' = DIVIDE([Sales Amount],[Total Transactions])
@@ -43,5 +7,4 @@ createOrReplace
 			lineageTag: 73c022c7-a42d-477e-9c42-4a922ff92a33
 
 			annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
->>>>>>> origin/main
 
