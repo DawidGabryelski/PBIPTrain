@@ -1,23 +1,19 @@
 table MeasureFolder
-<<<<<<< HEAD
 	lineageTag: 0fd8c536-63d6-4ea3-b2aa-72e6ed70baa1
 
 	measure 'Sales Amount' = SUM(FactSales[Sales])
 		formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
 		lineageTag: 9041bfe9-db86-48d2-86bd-2373306d7fc2
-=======
 	lineageTag: 1ec31e93-c639-48a9-a4fc-7f4e82564085
 
 	measure 'Sales Amount' = SUM(FactSales[Sales])
 		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
 		lineageTag: 4c110ea5-5050-413a-be29-82c56573f7d5
->>>>>>> origin/main
 
 		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
 
 	measure 'Total Quantity' = SUM(FactSales[Quantity])
 		formatString: 0
-<<<<<<< HEAD
 		lineageTag: fef3debb-fd29-463f-834d-39d944ed4831
 
 	measure 'Total Transactions' = COUNTROWS(FactSales)
@@ -27,7 +23,6 @@ table MeasureFolder
 	measure 'Total Discount' = SUM(FactSales[Discount])
 		formatString: "$"#,0.## ;-"$"#,0.##\ ;"$"#,0.##\
 		lineageTag: 3f965c7b-7398-4097-bea4-72c2dc7ffeb9
-=======
 		lineageTag: 41ed74d4-bad4-44cb-a672-a6083255dcd8
 
 	measure 'Total Transactions' = COUNTROWS(FactSales)
@@ -37,12 +32,10 @@ table MeasureFolder
 	measure 'Total Discount' = Sum(FactSales[Discount])
 		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
 		lineageTag: 8cc07598-3f1a-4c03-b351-29ff1ad0d31d
->>>>>>> origin/main
 
 		annotation PBI_FormatHint = {"currencyCulture":"en-EN"}
 
 	measure 'Total Profit' = SUM(FactSales[Profit])
-<<<<<<< HEAD
 		formatString: "$"#,0.##\ ;-"$"#,0.##\ ;"$"#,0.##\
 		lineageTag: 2d39f9dc-9066-49d8-9b2f-296a61ff15a1
 
@@ -60,7 +53,6 @@ table MeasureFolder
 	measure YoY% = DIVIDE([Sales Amount] - [Sales PY],[Sales Amount])
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: bed5eef9-bd6e-4f5a-8204-d13821b1a41e
-=======
 		formatString: #,0.##\ "$";-#,0.##\ "$";#,0.##\ "$"
 		lineageTag: 84cd10f8-01f4-4930-aae0-db911c157791
 
@@ -115,16 +107,12 @@ table MeasureFolder
 			```
 		lineageTag: db4cbd38-8ebe-4dc2-a454-c762d152e14b
 		dataCategory: ImageUrl
->>>>>>> origin/main
 
 	column Column
 		isHidden
 		formatString: 0
-<<<<<<< HEAD
 		lineageTag: ace75274-0202-4049-aaba-5b81b026cfc4
-=======
 		lineageTag: 19c4c5cf-e22c-4284-8580-51c05b39334d
->>>>>>> origin/main
 		summarizeBy: sum
 		isNameInferred
 		sourceColumn: [Column]
@@ -135,9 +123,6 @@ table MeasureFolder
 		mode: import
 		source = Row("Column", BLANK())
 
-<<<<<<< HEAD
 	annotation PBI_Id = 322654935d3f46cab4046549ea2d1f4b
-=======
 	annotation PBI_Id = c4ecc996727c4ac8bc70c7677c102a4a
->>>>>>> origin/main
 
