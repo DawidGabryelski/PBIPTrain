@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "1b888080768b5569a4cd",
   "position": {
-    "x": 1119.0243642657438,
-    "y": 226.38157369191853,
+    "x": 1112,
+    "y": 194,
     "z": 1000,
-    "height": 811.6607642124884,
-    "width": 756.44574623884978,
-    "tabOrder": 1000
+    "height": 440,
+    "width": 744,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -60,12 +60,12 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Average Order Value"
+                  "Property": "Total Profit"
                 }
               },
-              "queryRef": "MeasureFolder.Average Order Value",
-              "nativeQueryRef": "Average Order Value",
-              "displayName": "Average Order Value"
+              "queryRef": "MeasureFolder.Total Profit",
+              "nativeQueryRef": "Total Profit",
+              "displayName": "Total Profit"
             }
           ],
           "fieldParameters": [
@@ -96,7 +96,7 @@
                     "Entity": "MeasureFolder"
                   }
                 },
-                "Property": "Average Order Value"
+                "Property": "Total Profit"
               }
             },
             "direction": "Descending"
@@ -339,7 +339,7 @@
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Verdana'"
+                  "Value": "'Arial'"
                 }
               }
             },
@@ -353,7 +353,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "14D"
                 }
               }
             }
@@ -366,14 +366,14 @@
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Verdana'"
+                  "Value": "'Arial'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "14D"
                 }
               }
             },
@@ -402,7 +402,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Consumers are our main customer type but home office has biggest average order value'"
+                  "Value": "'CONSUMER SEGMENT COMPARED AMONG DIFFRENT MEASURES'"
                 }
               }
             },
@@ -416,7 +416,7 @@
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Verdana'"
+                  "Value": "'Arial'"
                 }
               }
             },
@@ -436,7 +436,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Cosumer segment compared among diffrent measures'"
+                  "Value": "''"
                 }
               }
             },
@@ -444,6 +444,13 @@
               "expr": {
                 "Literal": {
                   "Value": "15D"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -464,6 +471,83 @@
               "expr": {
                 "Literal": {
                   "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "type": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Default'"
+                }
+              }
+            },
+            "themedValueFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "actionFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 5,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "themedTitleFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Arial'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "showActionsInTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
