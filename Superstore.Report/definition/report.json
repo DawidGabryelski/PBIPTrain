@@ -48,6 +48,9 @@
       }
     ]
   },
+  "publicCustomVisuals": [
+    "htmlContent443BE3AD55E043BF878BED274D3A6855"
+  ],
   "resourcePackages": [
     {
       "name": "SharedResources",
@@ -75,13 +78,8 @@
           "type": "Image"
         },
         {
-          "name": "Zrzut_ekranu_2026-12-03_144119167656400483026.png",
-          "path": "Zrzut_ekranu_2026-12-03_144119167656400483026.png",
-          "type": "Image"
-        },
-        {
-          "name": "Zrzut_ekranu_2026-12-03_1441199193507171279149.png",
-          "path": "Zrzut_ekranu_2026-12-03_1441199193507171279149.png",
+          "name": "Zrzut_ekranu_2026-12-03_1441193473840582409803.png",
+          "path": "Zrzut_ekranu_2026-12-03_1441193473840582409803.png",
           "type": "Image"
         }
       ]

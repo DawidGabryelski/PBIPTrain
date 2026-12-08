@@ -3,8 +3,8 @@
   "name": "2c5bd9d8933e80d0b10b",
   "displayName": "Customers",
   "displayOption": "FitToPage",
-  "height": 1080,
-  "width": 1920,
+  "height": 1600,
+  "width": 1000,
   "objects": {
     "background": [
       {
@@ -21,8 +21,26 @@
               "color": {
                 "expr": {
                   "ThemeDataColor": {
-                    "ColorId": 2,
+                    "ColorId": 3,
                     "Percent": 0
+                  }
+                }
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "''"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "Literal": {
+                    "Value": "''"
                   }
                 }
               }
@@ -55,7 +73,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "Zrzut_ekranu_2026-12-03_1441199193507171279149.png"
+                    "ItemName": "Zrzut_ekranu_2026-12-03_1441193473840582409803.png"
                   }
                 }
               },
@@ -104,6 +122,26 @@
                 "Value": "20D"
               }
             }
+          },
+          "border": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "displayArea": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Middle'"
+              }
+            }
           }
         }
       }
@@ -122,26 +160,6 @@
     },
     {
       "source": "6900bb3e815a2ec7b37a",
-      "target": "6571694ad207450bed01",
-      "type": "NoFilter"
-    },
-    {
-      "source": "6900bb3e815a2ec7b37a",
-      "target": "b7f508805bcc086516ac",
-      "type": "NoFilter"
-    },
-    {
-      "source": "b7f508805bcc086516ac",
-      "target": "c3ff4e90c8067dcd67c8",
-      "type": "NoFilter"
-    },
-    {
-      "source": "b7f508805bcc086516ac",
-      "target": "1b888080768b5569a4cd",
-      "type": "NoFilter"
-    },
-    {
-      "source": "b7f508805bcc086516ac",
       "target": "6571694ad207450bed01",
       "type": "NoFilter"
     }

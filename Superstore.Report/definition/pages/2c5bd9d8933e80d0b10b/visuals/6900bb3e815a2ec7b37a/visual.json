@@ -2,12 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6900bb3e815a2ec7b37a",
   "position": {
-    "x": 329.44960724271073,
-    "y": 195.09306350685662,
-    "z": 5000,
-    "height": 440,
-    "width": 740,
-    "tabOrder": 4000
+    "x": 70.893356410597789,
+    "y": 400.8201304753029,
+    "z": 3000,
+    "height": 275,
+    "width": 867.5
   },
   "visual": {
     "visualType": "tableEx",
@@ -46,35 +45,31 @@
             },
             {
               "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasureFolder"
-                    }
-                  },
-                  "Property": "Sales Amount"
-                }
-              },
-              "queryRef": "MeasureFolder.Sales Amount",
-              "nativeQueryRef": "Sales Amount",
-              "displayName": "Sales Amount"
-            }
-          ],
-          "fieldParameters": [
-            {
-              "parameterExpr": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Customer Sales"
+                      "Entity": "DimLocation"
                     }
                   },
-                  "Property": "Customer Sales"
+                  "Property": "State"
                 }
               },
-              "index": 2,
-              "length": 1,
-              "sortDirection": "Descending"
+              "queryRef": "DimLocation.State",
+              "nativeQueryRef": "State"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimLocation"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "DimLocation.City",
+              "nativeQueryRef": "City"
             }
           ]
         }
@@ -83,16 +78,16 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "MeasureFolder"
+                    "Entity": "DimCustomer"
                   }
                 },
-                "Property": "Sales Amount"
+                "Property": "CustomerName"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ]
       }
@@ -104,7 +99,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "224.41584670673134D"
+                  "Value": "249.04751566580745D"
                 }
               }
             }
@@ -118,13 +113,13 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "320D"
+                  "Value": "201.45250280234993D"
                 }
               }
             }
           },
           "selector": {
-            "metadata": "MeasureFolder.Sales Amount"
+            "metadata": "DimSegment.Segment"
           }
         },
         {
@@ -132,13 +127,13 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "320D"
+                  "Value": "184.90001390466455D"
                 }
               }
             }
           },
           "selector": {
-            "metadata": "MeasureFolder.Total Transactions"
+            "metadata": "DimLocation.State"
           }
         },
         {
@@ -146,13 +141,13 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "320D"
+                  "Value": "187D"
                 }
               }
             }
           },
           "selector": {
-            "metadata": "MeasureFolder.Average Order Value"
+            "metadata": "DimLocation.City"
           }
         }
       ],
@@ -184,126 +179,6 @@
         }
       ],
       "columnFormatting": [
-        {
-          "properties": {
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Right'"
-                }
-              }
-            },
-            "labelPrecision": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "MeasureFolder.Sales Amount"
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "labelPrecision": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "MeasureFolder.Average Order Value"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "MeasureFolder.Total Transactions"
-          }
-        },
         {
           "properties": {
             "alignment": {

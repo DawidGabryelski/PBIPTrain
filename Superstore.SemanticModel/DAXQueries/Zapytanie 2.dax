@@ -1,0 +1,51 @@
+DEFINE FUNCTION
+KPIGradient =
+		(
+		        Width: INT64,
+		        Height: INT64,
+		        Label1: STRING, Value1: ANYVAL,
+		        Label2: STRING, Value2: ANYVAL,
+		        Label3: STRING, Value3: ANYVAL,
+		        Label4: STRING, Value4: ANYVAL,
+		        Icon: STRING,
+		        ColorStart: STRING,
+		        ColorEnd: STRING,
+		        LabelColor: STRING,
+		        ValueColor: STRING,
+		        LabelSize: INT64,
+		        ValueSize: INT64
+		    ) =>
+		
+		    -- Tło: brak kolorów = białe pole, jeden kolor = jednolite, dwa = gradient
+		    VAR HasStart  = ColorStart <> ""
+		    VAR HasEnd    = ColorEnd <> ""
+		    VAR Background =
+		        IF (
+		            NOT HasStart,
+		            "#FFFFFF",
+		            "linear-gradient(135deg," & ColorStart & " 0%," & IF ( HasEnd, ColorEnd, ColorStart ) & " 100%)"
+		        )
+		
+		    -- Kolory tekstu: domyślnie ciemne na białym, jasne na kolorowym tle
+		    VAR LColor = IF ( LabelColor <> "", LabelColor, IF ( HasStart, "rgba(255,255,255,0.8)", "#6B6B66" ) )
+		    VAR VColor = IF ( ValueColor <> "", ValueColor, IF ( HasStart, "#FFFFFF", "#2C2C2A" ) )
+		
+		    -- Rozmiary tekstu (px)
+		    VAR LSize = COALESCE ( LabelSize, 12 )
+		    VAR VSize = COALESCE ( ValueSize, 20 )
+		
+		    VAR Wiersz   = "display:flex;flex-direction:column;gap:2px;"
+		    VAR Etykieta = "font-size:" & LSize & "px;color:" & LColor & ";"
+		    VAR Wartosc  = "font-size:" & VSize & "px;font-weight:600;color:" & VColor & ";"
+		    VAR Ramka    = IF ( HasStart, "", "border:1px solid #E2E2DE;" )
+		
+		    RETURN
+		    "<div style='box-sizing:border-box;width:" & Width & "px;height:" & Height & "px;display:flex;font-family:Segoe UI,Arial,sans-serif;background:" & Background & ";" & Ramka & "border-radius:12px;overflow:hidden;'>
+		       <div style='width:50%;display:flex;align-items:center;justify-content:center;'>" & Icon & "</div>
+		       <div style='width:50%;padding:18px 16px;display:flex;flex-direction:column;justify-content:space-between;'>
+		           <div style='" & Wiersz & "'><span style='" & Etykieta & "'>" & Label1 & "</span><span style='" & Wartosc & "'>" & Value1 & "</span></div>
+		           <div style='" & Wiersz & "'><span style='" & Etykieta & "'>" & Label2 & "</span><span style='" & Wartosc & "'>" & Value2 & "</span></div>
+		           <div style='" & Wiersz & "'><span style='" & Etykieta & "'>" & Label3 & "</span><span style='" & Wartosc & "'>" & Value3 & "</span></div>
+		           <div style='" & Wiersz & "'><span style='" & Etykieta & "'>" & Label4 & "</span><span style='" & Wartosc & "'>" & Value4 & "</span></div>
+		       </div>
+		     </div>"
