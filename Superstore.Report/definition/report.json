@@ -10,7 +10,7 @@
       },
       "type": "SharedResources"
     },
-     "customTheme": {
+    "customTheme": {
       "name": "Custom7122501374745989.json",
       "reportVersionAtImport": {
         "visual": "2.14.0",
@@ -68,6 +68,21 @@
           "name": "Custom7122501374745989.json",
           "path": "Custom7122501374745989.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "store-svgrepo-com8340709730357995.svg",
+          "path": "store-svgrepo-com8340709730357995.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Zrzut_ekranu_2026-12-03_144119167656400483026.png",
+          "path": "Zrzut_ekranu_2026-12-03_144119167656400483026.png",
+          "type": "Image"
+        },
+        {
+          "name": "Zrzut_ekranu_2026-12-03_1441199193507171279149.png",
+          "path": "Zrzut_ekranu_2026-12-03_1441199193507171279149.png",
+          "type": "Image"
         }
       ]
     }

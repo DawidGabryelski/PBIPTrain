@@ -4,7 +4,7 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 236.75740839136762,
+        "x": 477.13059903701605,
         "y": 0
       },
       "nodes": [
@@ -140,16 +140,15 @@
         },
         {
           "location": {
-            "x": 795.2800108440299,
-            "y": 813.98868006960106
+            "x": 1834.4667054308964,
+            "y": 289.61284113424676
           },
           "nodeIndex": "MeasureFolder",
-          "nodeLineageTag": "0fd8c536-63d6-4ea3-b2aa-72e6ed70baa1",
           "size": {
             "height": 200,
             "width": 234
           },
-          "zIndex": 11
+          "zIndex": 0
         },
         {
           "location": {
@@ -173,18 +172,6 @@
           "nodeLineageTag": "09aaacac-668c-4091-bd05-7b66f1feab0e",
           "size": {
             "height": 152,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 1834.4667054308964,
-            "y": 289.61284113424676
-          },
-          "nodeIndex": "MeasureFolder",
-          "size": {
-            "height": 200,
             "width": 234
           },
           "zIndex": 0

@@ -15,6 +15,95 @@
                 "Value": "0D"
               }
             }
+          },
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 2,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Zrzut ekranu 2026-12-03 144119.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Zrzut_ekranu_2026-12-03_1441199193507171279149.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "inputBoxColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 3,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+          },
+          "backgroundColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 4,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "20D"
+              }
+            }
           }
         }
       }
@@ -22,68 +111,38 @@
   },
   "visualInteractions": [
     {
-      "source": "1e757198d004ea652050",
-      "target": "188e269134ad15e77050",
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "1b888080768b5569a4cd",
       "type": "NoFilter"
     },
     {
-      "source": "da78e34304e36cbe3d9a",
-      "target": "188e269134ad15e77050",
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "c3ff4e90c8067dcd67c8",
       "type": "NoFilter"
     },
     {
-      "source": "da78e34304e36cbe3d9a",
-      "target": "a514e457879ed30c2201",
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "6571694ad207450bed01",
       "type": "NoFilter"
     },
     {
-      "source": "1e757198d004ea652050",
-      "target": "a514e457879ed30c2201",
+      "source": "6900bb3e815a2ec7b37a",
+      "target": "b7f508805bcc086516ac",
       "type": "NoFilter"
     },
     {
-      "source": "da78e34304e36cbe3d9a",
-      "target": "d56cbd5027a13048b8e0",
-      "type": "DataFilter"
-    },
-    {
-      "source": "1e757198d004ea652050",
-      "target": "d56cbd5027a13048b8e0",
-      "type": "DataFilter"
-    },
-    {
-      "source": "4aa0a14454764fa0f4aa",
-      "target": "d56cbd5027a13048b8e0",
+      "source": "b7f508805bcc086516ac",
+      "target": "c3ff4e90c8067dcd67c8",
       "type": "NoFilter"
     },
     {
-      "source": "4aa0a14454764fa0f4aa",
-      "target": "a514e457879ed30c2201",
+      "source": "b7f508805bcc086516ac",
+      "target": "1b888080768b5569a4cd",
       "type": "NoFilter"
     },
     {
-      "source": "4aa0a14454764fa0f4aa",
-      "target": "78a58ab057ebc790a204",
-      "type": "NoFilter"
-    },
-    {
-      "source": "1e757198d004ea652050",
-      "target": "aafbaa87c635c7c8e305",
-      "type": "NoFilter"
-    },
-    {
-      "source": "da78e34304e36cbe3d9a",
-      "target": "aafbaa87c635c7c8e305",
-      "type": "NoFilter"
-    },
-    {
-      "source": "aafbaa87c635c7c8e305",
-      "target": "1e757198d004ea652050",
-      "type": "NoFilter"
-    },
-    {
-      "source": "aafbaa87c635c7c8e305",
-      "target": "a514e457879ed30c2201",
+      "source": "b7f508805bcc086516ac",
+      "target": "6571694ad207450bed01",
       "type": "NoFilter"
     }
   ]

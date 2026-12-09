@@ -1,6 +1,29 @@
 table 'Customer Sales'
 	lineageTag: 55b02406-6f13-4f00-80cf-5ea3c114bf01
 
+	measure 'Segment Icon' =
+			
+			VAR Seg = SELECTEDVALUE(DimSegment[Segment])
+			VAR Heead = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24' fill='none' stroke='%23185FA5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>"
+			VAR HomeOffice =
+			    "<path d='M3 11l9-8 9 8'/><path d='M5 10v10h14V10'/><path d='M10 20v-6h4v6'/>"
+			VAR Consumer =
+			    "<circle cx='12' cy='8' r='4'/><path d='M4 21c0-4 4-6 8-6s8 2 8 6'/>"
+			VAR Corporate =
+			    "<path d='M5 21V3h14v18'/><path d='M9 7h2M13 7h2M9 11h2M13 11h2'/><path d='M10 21v-4h4v4'/>"
+			VAR Body =
+			    SWITCH(
+			        "Home Office", HomeOffice,
+			        "Consumer", Consumer,
+			        "Corporate", Corporate
+			    )
+			RETURN
+			    IF(NOT ISBLANK(Body), Heead & Body & "</svg>")
+		lineageTag: 4dab0037-822f-4362-8e2a-f5acb0de5cc0
+		dataCategory: ImageUrl
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column 'Customer Sales'
 		lineageTag: c1790e12-b8fe-49b1-9858-fbc0eb9829ac
 		summarizeBy: none

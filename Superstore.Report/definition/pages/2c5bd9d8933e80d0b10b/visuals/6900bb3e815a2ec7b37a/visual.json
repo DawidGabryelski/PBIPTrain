@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6900bb3e815a2ec7b37a",
   "position": {
-    "x": 237.42457728664627,
-    "y": 226.38157369191853,
-    "z": 1000,
-    "height": 382.82412461722811,
-    "width": 820.86326720809484,
-    "tabOrder": 2000
+    "x": 329.44960724271073,
+    "y": 195.09306350685662,
+    "z": 5000,
+    "height": 440,
+    "width": 740,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "tableEx",
@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "DimCustomer.CustomerName",
-              "nativeQueryRef": "Customer Name",
-              "displayName": "Customer Name"
+              "nativeQueryRef": "Customer ",
+              "displayName": "Customer "
             },
             {
               "field": {
@@ -42,8 +42,7 @@
                 }
               },
               "queryRef": "DimSegment.Segment",
-              "nativeQueryRef": "Customer Type",
-              "displayName": "Customer Type"
+              "nativeQueryRef": "Segment"
             },
             {
               "field": {
@@ -53,12 +52,12 @@
                       "Entity": "MeasureFolder"
                     }
                   },
-                  "Property": "Average Order Value"
+                  "Property": "Sales Amount"
                 }
               },
-              "queryRef": "MeasureFolder.Average Order Value",
-              "nativeQueryRef": "Average Order Value",
-              "displayName": "Average Order Value"
+              "queryRef": "MeasureFolder.Sales Amount",
+              "nativeQueryRef": "Sales Amount",
+              "displayName": "Sales Amount"
             }
           ],
           "fieldParameters": [
@@ -90,7 +89,7 @@
                     "Entity": "MeasureFolder"
                   }
                 },
-                "Property": "Average Order Value"
+                "Property": "Sales Amount"
               }
             },
             "direction": "Descending"
@@ -105,7 +104,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "238.39308981996152D"
+                  "Value": "224.41584670673134D"
                 }
               }
             }
@@ -119,21 +118,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "226.12329853669496D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "DimSegment.Segment"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "185D"
+                  "Value": "320D"
                 }
               }
             }
@@ -147,7 +132,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "239.27327699334498D"
+                  "Value": "320D"
                 }
               }
             }
@@ -161,7 +146,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "303.6239739541121D"
+                  "Value": "320D"
                 }
               }
             }
@@ -184,7 +169,7 @@
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Verdana'"
+                  "Value": "'Arial'"
                 }
               }
             },
@@ -204,7 +189,7 @@
             "styleValues": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -212,8 +197,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "null"
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
                     }
                   }
                 }
@@ -251,8 +237,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "null"
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
                     }
                   }
                 }
@@ -297,8 +284,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "null"
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
                     }
                   }
                 }
@@ -328,20 +316,6 @@
           },
           "selector": {
             "metadata": "DimCustomer.CustomerName"
-          }
-        },
-        {
-          "properties": {
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Left'"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "DimSegment.Segment"
           }
         }
       ],
@@ -400,6 +374,13 @@
                   }
                 }
               }
+            },
+            "imageHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "75D"
+                }
+              }
             }
           }
         }
@@ -410,7 +391,7 @@
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Verdana'"
+                  "Value": "'Arial'"
                 }
               }
             },
@@ -418,6 +399,13 @@
               "expr": {
                 "Literal": {
                   "Value": "14D"
+                }
+              }
+            },
+            "urlIcon": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

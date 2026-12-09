@@ -1,0 +1,163 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "82fea036b52f74d6b54d",
+  "displayName": "Products",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "''"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "Literal": {
+                    "Value": "''"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Zrzut ekranu 2026-12-03 144119.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Zrzut_ekranu_2026-12-03_144119167656400483026.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "backgroundColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 4,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+          },
+          "inputBoxColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 3,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "c18e8a1a43da2890b5e9",
+      "target": "4849c2f5b3219ea2a6c5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1e4830d3290366d68f99",
+      "target": "4849c2f5b3219ea2a6c5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1e4830d3290366d68f99",
+      "target": "047645150728371734db",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c18e8a1a43da2890b5e9",
+      "target": "047645150728371734db",
+      "type": "NoFilter"
+    },
+    {
+      "source": "3f0d4fdf97b13ecb7a97",
+      "target": "047645150728371734db",
+      "type": "NoFilter"
+    },
+    {
+      "source": "3f0d4fdf97b13ecb7a97",
+      "target": "c1beeaaee841ec13bcc3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c18e8a1a43da2890b5e9",
+      "target": "2ea0f0e833bf5cd1b2e2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1e4830d3290366d68f99",
+      "target": "2ea0f0e833bf5cd1b2e2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2ea0f0e833bf5cd1b2e2",
+      "target": "c18e8a1a43da2890b5e9",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2ea0f0e833bf5cd1b2e2",
+      "target": "047645150728371734db",
+      "type": "NoFilter"
+    }
+  ]
+}
