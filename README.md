@@ -190,7 +190,12 @@ Osobna gałąź utworzona z ukończonej wersji. Pokazuje budowę nowej wersji na
 
 <img width="443" height="662" alt="MobilePage" src="https://github.com/user-attachments/assets/aabd71e9-3469-4009-93b0-2c58551ec4c4" />
 
-- **Tabela klientów** - Zachowana z wersji desktopowej...
+
+- **Wyszukiwarka i fragmentatory** - Pozwalają zidentyfikować konkretnych klientów klientów 
+- **Tabela klientów** - Zachowana z wersji desktopowej. Dodane zostały dane lokalizacyjne klientów by uniknąć pomylenia klientów którzy nazywają się tak samo.
+- **KPI** - Pokazują sprzedaż i zamówienia danego klienta.  
+- **Tabela produktów** -  pozuje dokonane zakupy i ich kwoty.
+- **Wykres kolumnowy** - Pozwala określić preferowany sposób dostawy
 
 
 ## 5. Wnioski
@@ -216,16 +221,4 @@ Osobna gałąź utworzona z ukończonej wersji. Pokazuje budowę nowej wersji na
 - Dane są przykładowe i kończą się w 2017 roku, więc wnioski analityczne mają charakter demonstracyjny.
 - Power BI Desktop nie oferuje osobnego układu tabletu. Wersja pod tablet to zmiana rozmiaru strony albo układ telefonu.
 
-## 6. Struktura repozytorium
 
-```
-Superstore.SemanticModel/   model semantyczny (TMDL)
-Superstore.Report/          raport (PBIR)
-Superstore.pbip             plik projektu
-README.md
-```
-
-| Tag | Opis |
-|---|---|
-| `v1.0-final` | ukończona wersja desktopowa (`main`) |
-| `v1.0-mobile` | wersja z widokiem mobilnym (`Mobile-View`) |
